@@ -1,0 +1,22 @@
+{
+  "name": "nba-prediction-mern",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"node --watch server.js\" \"vite --host 127.0.0.1\" ",
+    "seed": "node seed.js",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongodb": "^6.13.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0",
+    "concurrently": "^9.1.2"
+  }
+}
