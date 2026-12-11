@@ -1,0 +1,1 @@
+import 'dotenv/config'; import {MongoClient} from 'mongodb'; const client=new MongoClient(process.env.MONGODB_URI||'mongodb://127.0.0.1:27017'); export async function database(){await client.connect();return client.db(process.env.DB_NAME||'nba_prediction')} export async function close(){await client.close()}
