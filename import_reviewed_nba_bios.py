@@ -43,6 +43,9 @@ def main():
     original = json.loads(args.bios.read_text(encoding="utf-8"))
     if not isinstance(original, dict):
         raise SystemExit("Expected player_bios.json to be an NBA-ID-keyed JSON object")
+    players = original.get("players", original)
+    if not isinstance(players, dict):
+        raise SystemExit("Expected players to be an NBA-ID-keyed JSON object")
     staged = defaultdict(list)
     with args.csv.open(newline="", encoding="utf-8-sig") as fh:
         reader = csv.DictReader(fh)
@@ -62,7 +65,7 @@ def main():
     unmatched = []
     for pid, rows in staged.items():
         if pid in conflicts: continue
-        bio = original.get(pid)
+        bio = players.get(pid)
         if not isinstance(bio, dict):
             unmatched.append(pid)
             continue
