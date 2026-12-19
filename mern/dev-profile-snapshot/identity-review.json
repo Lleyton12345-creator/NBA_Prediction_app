@@ -1,0 +1,1972 @@
+[
+  {
+    "nbaId": "101108",
+    "nba_name": "Chris Paul",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q46040"
+    ]
+  },
+  {
+    "nbaId": "101113",
+    "nba_name": "Ike Diogu",
+    "wikidata_names": [
+      "Ikechukwa Somotochukwa Diogu"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2419943"
+    ]
+  },
+  {
+    "nbaId": "1059",
+    "nba_name": "Aleksandar Djordjevic",
+    "wikidata_names": [
+      "Aleksandar Đorđević"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q380033"
+    ]
+  },
+  {
+    "nbaId": "1122",
+    "nba_name": "Dominique Wilkins",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q311533"
+    ]
+  },
+  {
+    "nbaId": "1134",
+    "nba_name": "Ike Austin",
+    "wikidata_names": [
+      "Isaac Austin"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2309877"
+    ]
+  },
+  {
+    "nbaId": "1138",
+    "nba_name": "Michael Hawkins",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2345897"
+    ]
+  },
+  {
+    "nbaId": "120",
+    "nba_name": "Steven Smith",
+    "wikidata_names": [
+      "Steve Smith"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q463200"
+    ]
+  },
+  {
+    "nbaId": "129",
+    "nba_name": "Dino Radja",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q142214"
+    ]
+  },
+  {
+    "nbaId": "1495",
+    "nba_name": "Tim Duncan",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q193020"
+    ]
+  },
+  {
+    "nbaId": "1503",
+    "nba_name": "Tracy McGrady",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q202295"
+    ]
+  },
+  {
+    "nbaId": "1505",
+    "nba_name": "Tariq Abdul-Wahad",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q1382444"
+    ]
+  },
+  {
+    "nbaId": "1626157",
+    "nba_name": "Karl-Anthony Towns",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q6372315"
+    ]
+  },
+  {
+    "nbaId": "1626167",
+    "nba_name": "Myles Turner",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q17403499"
+    ]
+  },
+  {
+    "nbaId": "1626171",
+    "nba_name": "Bobby Portis Jr.",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q19667582"
+    ]
+  },
+  {
+    "nbaId": "1626178",
+    "nba_name": "Rondae Hollis-Jefferson",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q17306022"
+    ]
+  },
+  {
+    "nbaId": "1626181",
+    "nba_name": "Norman Powell",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q16661017"
+    ]
+  },
+  {
+    "nbaId": "1626195",
+    "nba_name": "Willy Hernangomez",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q1554023"
+    ]
+  },
+  {
+    "nbaId": "1626205",
+    "nba_name": "Vincent Hunter",
+    "wikidata_names": [
+      "Vince Hunter"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q19878898"
+    ]
+  },
+  {
+    "nbaId": "1626242",
+    "nba_name": "Luis Montero",
+    "wikidata_names": [
+      "Luis David Monteró"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q19968886"
+    ]
+  },
+  {
+    "nbaId": "1626273",
+    "nba_name": "Marcelo Huertas",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q716480"
+    ]
+  },
+  {
+    "nbaId": "1627215",
+    "nba_name": "Walt Lemon Jr.",
+    "wikidata_names": [
+      "Walter Lemon, Jr."
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q19879817"
+    ]
+  },
+  {
+    "nbaId": "1627751",
+    "nba_name": "Jakob Poeltl",
+    "wikidata_names": [
+      "Jakob Pöltl"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q20714917"
+    ]
+  },
+  {
+    "nbaId": "1627759",
+    "nba_name": "Jaylen Brown",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q19664817"
+    ]
+  },
+  {
+    "nbaId": "1627760",
+    "nba_name": "Cat Barber",
+    "wikidata_names": [
+      "Anthony Barber"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q16209351"
+    ]
+  },
+  {
+    "nbaId": "1627772",
+    "nba_name": "Daniel Hamilton",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q25190434"
+    ]
+  },
+  {
+    "nbaId": "1627780",
+    "nba_name": "Gary Payton II",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q19979256"
+    ]
+  },
+  {
+    "nbaId": "1627790",
+    "nba_name": "Ante Zizic",
+    "wikidata_names": [
+      "Ante Toni Žižić"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q19662887"
+    ]
+  },
+  {
+    "nbaId": "1627823",
+    "nba_name": "Juancho Hernangomez",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q18644229"
+    ]
+  },
+  {
+    "nbaId": "1628021",
+    "nba_name": "David Nwaba",
+    "wikidata_names": [
+      "David Ugochukwu Nwaba"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q27837999"
+    ]
+  },
+  {
+    "nbaId": "1628249",
+    "nba_name": "Mitchell Creek",
+    "wikidata_names": [
+      "Mitch Creek"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q6880844"
+    ]
+  },
+  {
+    "nbaId": "1628366",
+    "nba_name": "Lonzo Ball",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q23542695"
+    ]
+  },
+  {
+    "nbaId": "1628369",
+    "nba_name": "Jayson Tatum",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q21623063"
+    ]
+  },
+  {
+    "nbaId": "1628378",
+    "nba_name": "Donovan Mitchell",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q30122104"
+    ]
+  },
+  {
+    "nbaId": "1628384",
+    "nba_name": "OG Anunoby",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q28054144"
+    ]
+  },
+  {
+    "nbaId": "1628389",
+    "nba_name": "Bam Adebayo",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q21620668"
+    ]
+  },
+  {
+    "nbaId": "1628398",
+    "nba_name": "Kyle Kuzma",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q30063347"
+    ]
+  },
+  {
+    "nbaId": "1628401",
+    "nba_name": "Derrick White",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q30122669"
+    ]
+  },
+  {
+    "nbaId": "1628405",
+    "nba_name": "Johnathan Motley",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q27978936"
+    ]
+  },
+  {
+    "nbaId": "1628411",
+    "nba_name": "Wes Iwundu",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q30128275"
+    ]
+  },
+  {
+    "nbaId": "1628421",
+    "nba_name": "Devin Robinson",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q30066308"
+    ]
+  },
+  {
+    "nbaId": "1628426",
+    "nba_name": "Sasha Vezenkov",
+    "wikidata_names": [
+      "Aleksandar Vezenkov"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q4714896"
+    ]
+  },
+  {
+    "nbaId": "1628467",
+    "nba_name": "Maxi Kleber",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q1476337"
+    ]
+  },
+  {
+    "nbaId": "1628964",
+    "nba_name": "Mo Bamba",
+    "wikidata_names": [
+      "Mohamed Bamba"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q29318958"
+    ]
+  },
+  {
+    "nbaId": "1628969",
+    "nba_name": "Mikal Bridges",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q23800231"
+    ]
+  },
+  {
+    "nbaId": "1628973",
+    "nba_name": "Jalen Brunson",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q17305725"
+    ]
+  },
+  {
+    "nbaId": "1628983",
+    "nba_name": "Shai Gilgeous-Alexander",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q32860369"
+    ]
+  },
+  {
+    "nbaId": "1629004",
+    "nba_name": "Svi Mykhailiuk",
+    "wikidata_names": [
+      "Sviatoslav Mykhailiuk"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q14901752"
+    ]
+  },
+  {
+    "nbaId": "1629013",
+    "nba_name": "Landry Shamet",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q44968365"
+    ]
+  },
+  {
+    "nbaId": "1629071",
+    "nba_name": "LiAngelo Ball",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q28839762"
+    ]
+  },
+  {
+    "nbaId": "1629118",
+    "nba_name": "Thomas Welsh",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q20652410"
+    ]
+  },
+  {
+    "nbaId": "1629134",
+    "nba_name": "Kendrick Nunn",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q16228709"
+    ]
+  },
+  {
+    "nbaId": "1629244",
+    "nba_name": "Cam Reynolds",
+    "wikidata_names": [
+      "Cameron Reynolds"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q60413246"
+    ]
+  },
+  {
+    "nbaId": "1629594",
+    "nba_name": "Bennie Boatwright",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q73829306"
+    ]
+  },
+  {
+    "nbaId": "1629630",
+    "nba_name": "Ja Morant",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q59656031"
+    ]
+  },
+  {
+    "nbaId": "1629657",
+    "nba_name": "Kyle Guy",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q27909430"
+    ]
+  },
+  {
+    "nbaId": "1629663",
+    "nba_name": "Louis King",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q56282101"
+    ]
+  },
+  {
+    "nbaId": "1629712",
+    "nba_name": "Didi Louzada",
+    "wikidata_names": [
+      "Marcos Louzada Silva"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q64009610"
+    ]
+  },
+  {
+    "nbaId": "1629718",
+    "nba_name": "Charlie Brown Jr.",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q64985934"
+    ]
+  },
+  {
+    "nbaId": "1629729",
+    "nba_name": "Josh Reaves",
+    "wikidata_names": [
+      "Joshua Reaves"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q66006732"
+    ]
+  },
+  {
+    "nbaId": "1629742",
+    "nba_name": "Stanton Kidd",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q36293640"
+    ]
+  },
+  {
+    "nbaId": "1629833",
+    "nba_name": "Keljin Blevins",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q81914429"
+    ]
+  },
+  {
+    "nbaId": "1630163",
+    "nba_name": "LaMelo Ball",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q28741203"
+    ]
+  },
+  {
+    "nbaId": "1630164",
+    "nba_name": "James Wiseman",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q55614905"
+    ]
+  },
+  {
+    "nbaId": "1630178",
+    "nba_name": "Tyrese Maxey",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q62860683"
+    ]
+  },
+  {
+    "nbaId": "1630185",
+    "nba_name": "Nico Mannion",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q28839789"
+    ]
+  },
+  {
+    "nbaId": "1630209",
+    "nba_name": "Omer Yurtseven",
+    "wikidata_names": [
+      "Ömer Faruk Yurtseven"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q18129444"
+    ]
+  },
+  {
+    "nbaId": "1630231",
+    "nba_name": "KJ Martin",
+    "wikidata_names": [
+      "Kenyon Martin Jr."
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q90327686"
+    ]
+  },
+  {
+    "nbaId": "1630264",
+    "nba_name": "Anthony Gill",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q21621362"
+    ]
+  },
+  {
+    "nbaId": "1630273",
+    "nba_name": "Freddie Gillespie",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q84598809"
+    ]
+  },
+  {
+    "nbaId": "1630296",
+    "nba_name": "Braxton Key",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q63069483"
+    ]
+  },
+  {
+    "nbaId": "1630540",
+    "nba_name": "Miles McBride",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q100881311"
+    ]
+  },
+  {
+    "nbaId": "1630558",
+    "nba_name": "Davion Mitchell",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q100885338"
+    ]
+  },
+  {
+    "nbaId": "1630560",
+    "nba_name": "Cam Thomas",
+    "wikidata_names": [
+      "Cameron Thomas"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q96374318"
+    ]
+  },
+  {
+    "nbaId": "1630562",
+    "nba_name": "Matt Hurt",
+    "wikidata_names": [
+      "Matthew Hurt"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q62953883"
+    ]
+  },
+  {
+    "nbaId": "1630569",
+    "nba_name": "DJ Steward",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q97155821"
+    ]
+  },
+  {
+    "nbaId": "1630585",
+    "nba_name": "Marcus Garrett",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q58090075"
+    ]
+  },
+  {
+    "nbaId": "1630595",
+    "nba_name": "Cade Cunningham",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q65030944"
+    ]
+  },
+  {
+    "nbaId": "1630597",
+    "nba_name": "DJ Stewart",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q100927626"
+    ]
+  },
+  {
+    "nbaId": "1630631",
+    "nba_name": "Jose Alvarado",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q97185180"
+    ]
+  },
+  {
+    "nbaId": "1630686",
+    "nba_name": "Georgios Kalaitzakis",
+    "wikidata_names": [
+      "Giorgos Kalaitzakis"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q21295004"
+    ]
+  },
+  {
+    "nbaId": "1630691",
+    "nba_name": "Jamorko Pickett",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q100900865"
+    ]
+  },
+  {
+    "nbaId": "1630787",
+    "nba_name": "Cameron McGriff",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q96361372"
+    ]
+  },
+  {
+    "nbaId": "1630835",
+    "nba_name": "LJ Figueroa",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q100788279"
+    ]
+  },
+  {
+    "nbaId": "1630855",
+    "nba_name": "Zeng Zeng",
+    "wikidata_names": [
+      "Fanbo Zeng"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q106614926"
+    ]
+  },
+  {
+    "nbaId": "1631214",
+    "nba_name": "Alondes Williams",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q100956580"
+    ]
+  },
+  {
+    "nbaId": "1631234",
+    "nba_name": "Marcus Bingham Jr.",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q100751660"
+    ]
+  },
+  {
+    "nbaId": "1631254",
+    "nba_name": "Kenneth Lofton Jr.",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q107178269"
+    ]
+  },
+  {
+    "nbaId": "1641725",
+    "nba_name": "Trey Alexander",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q116848936"
+    ]
+  },
+  {
+    "nbaId": "1641764",
+    "nba_name": "Brandin Podziemski",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q116360316"
+    ]
+  },
+  {
+    "nbaId": "1641805",
+    "nba_name": "Landers Nolley II",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q78170396"
+    ]
+  },
+  {
+    "nbaId": "1641842",
+    "nba_name": "Ronald Holland II",
+    "wikidata_names": [
+      "Ron Holland"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q116407941"
+    ]
+  },
+  {
+    "nbaId": "1641844",
+    "nba_name": "Tarik Biberović",
+    "wikidata_names": [
+      "Tarık Biberoviç"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q64090032"
+    ]
+  },
+  {
+    "nbaId": "1641878",
+    "nba_name": "Damion Baugh",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q100746620"
+    ]
+  },
+  {
+    "nbaId": "1642259",
+    "nba_name": "Alex Sarr",
+    "wikidata_names": [
+      "Alexandre Sarr"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q118237185"
+    ]
+  },
+  {
+    "nbaId": "1642265",
+    "nba_name": "Rob Dillingham",
+    "wikidata_names": [
+      "Robert Dillingham"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q108435545"
+    ]
+  },
+  {
+    "nbaId": "1642365",
+    "nba_name": "Nikola Djurisic",
+    "wikidata_names": [
+      "Nikola Đurišić"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q106328437"
+    ]
+  },
+  {
+    "nbaId": "1642385",
+    "nba_name": "Cui Cui",
+    "wikidata_names": [
+      "Cui Yongxi"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q122412819"
+    ]
+  },
+  {
+    "nbaId": "1642473",
+    "nba_name": "Moses Wood",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q100961607"
+    ]
+  },
+  {
+    "nbaId": "1642845",
+    "nba_name": "VJ Edgecombe",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q123533017"
+    ]
+  },
+  {
+    "nbaId": "1642865",
+    "nba_name": "Yaxel Lendeborg",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q131991030"
+    ]
+  },
+  {
+    "nbaId": "1642888",
+    "nba_name": "Matt Cleveland",
+    "wikidata_names": [
+      "Matthew Cleveland"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q109282947"
+    ]
+  },
+  {
+    "nbaId": "1642939",
+    "nba_name": "Miles Kelly",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q133189745"
+    ]
+  },
+  {
+    "nbaId": "1642949",
+    "nba_name": "Yanic Konan Niederhäuser",
+    "wikidata_names": [
+      "Yanic Niederhäuser"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q111511684"
+    ]
+  },
+  {
+    "nbaId": "1642954",
+    "nba_name": "Will Richard",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q133189753"
+    ]
+  },
+  {
+    "nbaId": "1642961",
+    "nba_name": "RJ Luis Jr.",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q132889073"
+    ]
+  },
+  {
+    "nbaId": "1643410",
+    "nba_name": "Caleb Wilson",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q132067715"
+    ]
+  },
+  {
+    "nbaId": "1643723",
+    "nba_name": "Cameron Corhen",
+    "wikidata_names": [
+      "Cam Corhen"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q137889725"
+    ]
+  },
+  {
+    "nbaId": "165",
+    "nba_name": "Hakeem Olajuwon",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q273256"
+    ]
+  },
+  {
+    "nbaId": "1717",
+    "nba_name": "Dirk Nowitzki",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q44068"
+    ]
+  },
+  {
+    "nbaId": "1718",
+    "nba_name": "Paul Pierce",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q121647"
+    ]
+  },
+  {
+    "nbaId": "1764",
+    "nba_name": "J.R. Henderson",
+    "wikidata_names": [
+      "J. R. Sakuragi"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q568898"
+    ]
+  },
+  {
+    "nbaId": "1829",
+    "nba_name": "Ike Fontaine",
+    "wikidata_names": [
+      "Isaac Fontaine"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q3802207"
+    ]
+  },
+  {
+    "nbaId": "1869",
+    "nba_name": "Charles R. Jones",
+    "wikidata_names": [
+      "Charles Jones"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2959477"
+    ]
+  },
+  {
+    "nbaId": "1897",
+    "nba_name": "Metta World Peace",
+    "wikidata_names": [
+      "Metta Sandiford-Artest"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q295322"
+    ]
+  },
+  {
+    "nbaId": "1915",
+    "nba_name": "Evan Eschmeyer",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q3735165"
+    ]
+  },
+  {
+    "nbaId": "192",
+    "nba_name": "Dennis Scott",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q1189516"
+    ]
+  },
+  {
+    "nbaId": "1922",
+    "nba_name": "Francisco Elson",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q739832"
+    ]
+  },
+  {
+    "nbaId": "200778",
+    "nba_name": "James White",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q926014"
+    ]
+  },
+  {
+    "nbaId": "200790",
+    "nba_name": "Marcus Vinicius",
+    "wikidata_names": [
+      "Marquinhos Vieira"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2607044"
+    ]
+  },
+  {
+    "nbaId": "200811",
+    "nba_name": "Lou Amundson",
+    "wikidata_names": [
+      "Louis Amundson"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q681735"
+    ]
+  },
+  {
+    "nbaId": "200817",
+    "nba_name": "Pooh Jeter",
+    "wikidata_names": [
+      "Eugene Jeter"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2720428"
+    ]
+  },
+  {
+    "nbaId": "201142",
+    "nba_name": "Kevin Durant",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q29545"
+    ]
+  },
+  {
+    "nbaId": "201143",
+    "nba_name": "Al Horford",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q521931"
+    ]
+  },
+  {
+    "nbaId": "201180",
+    "nba_name": "Sun Sun",
+    "wikidata_names": [
+      "Sun Yue"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q514117"
+    ]
+  },
+  {
+    "nbaId": "201566",
+    "nba_name": "Russell Westbrook",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q196185"
+    ]
+  },
+  {
+    "nbaId": "201572",
+    "nba_name": "Brook Lopez",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q460131"
+    ]
+  },
+  {
+    "nbaId": "201580",
+    "nba_name": "JaVale McGee",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q553512"
+    ]
+  },
+  {
+    "nbaId": "201600",
+    "nba_name": "Omer Asik",
+    "wikidata_names": [
+      "Ömer Aşık"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q297474"
+    ]
+  },
+  {
+    "nbaId": "201611",
+    "nba_name": "Henry Walker",
+    "wikidata_names": [
+      "Bill Walker"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q547758"
+    ]
+  },
+  {
+    "nbaId": "201935",
+    "nba_name": "James Harden",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q136678"
+    ]
+  },
+  {
+    "nbaId": "201937",
+    "nba_name": "Ricky Rubio",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q212421"
+    ]
+  },
+  {
+    "nbaId": "201939",
+    "nba_name": "Stephen Curry",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q352159"
+    ]
+  },
+  {
+    "nbaId": "201950",
+    "nba_name": "Jrue Holiday",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q622213"
+    ]
+  },
+  {
+    "nbaId": "201957",
+    "nba_name": "Byron Mullens",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q926337"
+    ]
+  },
+  {
+    "nbaId": "202353",
+    "nba_name": "Tibor Pleiss",
+    "wikidata_names": [
+      "Tibor Pleiß"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q62873"
+    ]
+  },
+  {
+    "nbaId": "202683",
+    "nba_name": "Enes Freedom",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q715618"
+    ]
+  },
+  {
+    "nbaId": "202689",
+    "nba_name": "Kemba Walker",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q166871"
+    ]
+  },
+  {
+    "nbaId": "202691",
+    "nba_name": "Klay Thompson",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q29342"
+    ]
+  },
+  {
+    "nbaId": "202706",
+    "nba_name": "Jordan Hamilton",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q1703620"
+    ]
+  },
+  {
+    "nbaId": "202710",
+    "nba_name": "Jimmy Butler III",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q498348"
+    ]
+  },
+  {
+    "nbaId": "203076",
+    "nba_name": "Anthony Davis",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q317008"
+    ]
+  },
+  {
+    "nbaId": "203081",
+    "nba_name": "Damian Lillard",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q622308"
+    ]
+  },
+  {
+    "nbaId": "203083",
+    "nba_name": "Andre Drummond",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q493115"
+    ]
+  },
+  {
+    "nbaId": "203084",
+    "nba_name": "Harrison Barnes",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q222851"
+    ]
+  },
+  {
+    "nbaId": "203114",
+    "nba_name": "Khris Middleton",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q558663"
+    ]
+  },
+  {
+    "nbaId": "203147",
+    "nba_name": "Chris Smith",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q5108090"
+    ]
+  },
+  {
+    "nbaId": "203486",
+    "nba_name": "Mason Plumlee",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q6783608"
+    ]
+  },
+  {
+    "nbaId": "203507",
+    "nba_name": "Giannis Antetokounmpo",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q8991894"
+    ]
+  },
+  {
+    "nbaId": "203540",
+    "nba_name": "Gigi Datome",
+    "wikidata_names": [
+      "Luigi Datome"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q432446"
+    ]
+  },
+  {
+    "nbaId": "203903",
+    "nba_name": "Jordan Clarkson",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q17302809"
+    ]
+  },
+  {
+    "nbaId": "203906",
+    "nba_name": "Devyn Marble",
+    "wikidata_names": [
+      "Roy Devyn Marble"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q17183216"
+    ]
+  },
+  {
+    "nbaId": "203925",
+    "nba_name": "Joe Harris",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q16227291"
+    ]
+  },
+  {
+    "nbaId": "203926",
+    "nba_name": "Doug McDermott",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q732350"
+    ]
+  },
+  {
+    "nbaId": "203935",
+    "nba_name": "Marcus Smart",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q6758454"
+    ]
+  },
+  {
+    "nbaId": "203952",
+    "nba_name": "Andrew Wiggins",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q4758911"
+    ]
+  },
+  {
+    "nbaId": "203999",
+    "nba_name": "Nikola Jokić",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q17281073"
+    ]
+  },
+  {
+    "nbaId": "204001",
+    "nba_name": "Kristaps Porziņģis",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q14834367"
+    ]
+  },
+  {
+    "nbaId": "2045",
+    "nba_name": "Hedo Turkoglu",
+    "wikidata_names": [
+      "Hidayet Türkoğlu"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q298981"
+    ]
+  },
+  {
+    "nbaId": "2143",
+    "nba_name": "Pepe Sanchez",
+    "wikidata_names": [
+      "Juan Ignacio Sánchez"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q556418"
+    ]
+  },
+  {
+    "nbaId": "2200",
+    "nba_name": "Pau Gasol",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q193052"
+    ]
+  },
+  {
+    "nbaId": "221",
+    "nba_name": "Clar. Weatherspoon",
+    "wikidata_names": [
+      "Clarence Weatherspoon"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2309475"
+    ]
+  },
+  {
+    "nbaId": "23",
+    "nba_name": "Dennis Rodman",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q201608"
+    ]
+  },
+  {
+    "nbaId": "2436",
+    "nba_name": "Flip Murray",
+    "wikidata_names": [
+      "Ronald Murray"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q1367824"
+    ]
+  },
+  {
+    "nbaId": "2454",
+    "nba_name": "Junior Harrington",
+    "wikidata_names": [
+      "Lorinza Harrington"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2339106"
+    ]
+  },
+  {
+    "nbaId": "246",
+    "nba_name": "Greg Anderson",
+    "wikidata_names": [
+      "Greg \"Cadillac\" Anderson"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q640300"
+    ]
+  },
+  {
+    "nbaId": "2471",
+    "nba_name": "Mike Batiste",
+    "wikidata_names": [
+      "Michael Batiste"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q725886"
+    ]
+  },
+  {
+    "nbaId": "2501",
+    "nba_name": "Reggie Evans",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2561832"
+    ]
+  },
+  {
+    "nbaId": "252",
+    "nba_name": "Karl Malone",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q199896"
+    ]
+  },
+  {
+    "nbaId": "2546",
+    "nba_name": "Carmelo Anthony",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q129041"
+    ]
+  },
+  {
+    "nbaId": "2548",
+    "nba_name": "Dwyane Wade",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q31683"
+    ]
+  },
+  {
+    "nbaId": "2552",
+    "nba_name": "Michael Sweetney",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2464807"
+    ]
+  },
+  {
+    "nbaId": "2694",
+    "nba_name": "Josh Powell",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q204285"
+    ]
+  },
+  {
+    "nbaId": "2730",
+    "nba_name": "Dwight Howard",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q25278"
+    ]
+  },
+  {
+    "nbaId": "2747",
+    "nba_name": "JR Smith",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q669334"
+    ]
+  },
+  {
+    "nbaId": "2754",
+    "nba_name": "Tony Allen",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q443412"
+    ]
+  },
+  {
+    "nbaId": "2775",
+    "nba_name": "Ha Ha",
+    "wikidata_names": [
+      "Ha Seung-Jin"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q483890"
+    ]
+  },
+  {
+    "nbaId": "2788",
+    "nba_name": "DJ Mbenga",
+    "wikidata_names": [
+      "Didier Mbenga"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q381762"
+    ]
+  },
+  {
+    "nbaId": "316",
+    "nba_name": "Richard Manning",
+    "wikidata_names": [
+      "Rich Manning"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q3934735"
+    ]
+  },
+  {
+    "nbaId": "358",
+    "nba_name": "Anfernee Hardaway",
+    "wikidata_names": [
+      "Penny Hardaway"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q317209"
+    ]
+  },
+  {
+    "nbaId": "375",
+    "nba_name": "Isaiah Rider",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2561495"
+    ]
+  },
+  {
+    "nbaId": "390",
+    "nba_name": "Sasha Danilovic",
+    "wikidata_names": [
+      "Predrag Danilović"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q460507"
+    ]
+  },
+  {
+    "nbaId": "397",
+    "nba_name": "Reggie Miller",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q270966"
+    ]
+  },
+  {
+    "nbaId": "406",
+    "nba_name": "Shaquille O'Neal",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q169452"
+    ]
+  },
+  {
+    "nbaId": "467",
+    "nba_name": "Jason Kidd",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q221341"
+    ]
+  },
+  {
+    "nbaId": "56",
+    "nba_name": "Gary Payton",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q309872"
+    ]
+  },
+  {
+    "nbaId": "7",
+    "nba_name": "Dan Schayes",
+    "wikidata_names": [
+      "Danny Schayes"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q324842"
+    ]
+  },
+  {
+    "nbaId": "70",
+    "nba_name": "Steve Kerr",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q523630"
+    ]
+  },
+  {
+    "nbaId": "708",
+    "nba_name": "Kevin Garnett",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q189240"
+    ]
+  },
+  {
+    "nbaId": "727",
+    "nba_name": "Eric Snow",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q930445"
+    ]
+  },
+  {
+    "nbaId": "73",
+    "nba_name": "Hot Rod Williams",
+    "wikidata_names": [
+      "John Williams"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q1606354"
+    ]
+  },
+  {
+    "nbaId": "764",
+    "nba_name": "David Robinson",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q211876"
+    ]
+  },
+  {
+    "nbaId": "787",
+    "nba_name": "Charles Barkley",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q192707"
+    ]
+  },
+  {
+    "nbaId": "947",
+    "nba_name": "Allen Iverson",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q190094"
+    ]
+  },
+  {
+    "nbaId": "951",
+    "nba_name": "Ray Allen",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q208623"
+    ]
+  },
+  {
+    "nbaId": "959",
+    "nba_name": "Steve Nash",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q192955"
+    ]
+  },
+  {
+    "nbaId": "977",
+    "nba_name": "Kobe Bryant",
+    "wikidata_names": [
+      ""
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q25369"
+    ]
+  },
+  {
+    "nbaId": "981",
+    "nba_name": "Efthimios Rentzias",
+    "wikidata_names": [
+      "Efthimis Rentzias"
+    ],
+    "qids": [
+      "http://www.wikidata.org/entity/Q2559254"
+    ]
+  }
+]
