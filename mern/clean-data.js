@@ -27,7 +27,7 @@ export function makeProfile(id, master, bio, seasons) {
   const pairs= [[bio.draft_round,bio.draft_pick],...newest.map(x=>[x.totals.draft_round,x.totals.draft_number])];
   const validPairs=pairs.map(([a,b])=>[positiveInt(a),positiveInt(b)]).filter(([a,b])=>a&&b);
   const uniquePairs=new Set(validPairs.map(x=>x.join('|')));
-  const explicit=[bio.draft_status,bio.draft_round,bio.draft_pick,...newest.flatMap(x=>[x.totals.draft_round,x.totals.draft_number])].some(undrafted);
+  const explicit=[bio.draft_status,bio.draft_year,bio.draft_round,bio.draft_pick,...newest.flatMap(x=>[x.totals.draft_year,x.totals.draft_round,x.totals.draft_number])].some(undrafted);
   const conflict=uniquePairs.size>1||(explicit&&uniquePairs.size>0);
   const draft=conflict?'conflicting':explicit?'undrafted':uniquePairs.size?'drafted':'unknown';
   const [round,pick]=draft==='drafted'?validPairs[0]:[null,null];
@@ -35,7 +35,8 @@ export function makeProfile(id, master, bio, seasons) {
     nbaId:id, name:str(master.name)??null, first_season:num(master.first_season),last_season:num(master.last_season),
     position:str(bio.position),height:str(first(bio.height,...rowValues('player_height'))),
     weight:num(first(bio.weight,...rowValues('player_weight'))),
-    draft_year:y,draft_round:draft==='undrafted'?'N/A':round,draft_pick:draft==='undrafted'?'N/A':pick,
+    draft_year:draft==='undrafted'?'Undrafted':y,draft_round:draft==='undrafted'?'Undrafted':round,draft_pick:draft==='undrafted'?'Undrafted':pick,
+    ...(draft==='undrafted'&&y?{draft_eligibility_year:y}:{}),
     draft_status:draft,draft_conflict:conflict,
     headshot:null,headshot_candidate_url:'https://cdn.nba.com/headshots/nba/latest/1040x760/'+id+'.png',
     last_observed_season:latest?.season??null,last_observed_team_id:latest?.lastObservedTeamId??null,
@@ -128,7 +129,7 @@ async function run() {
   const cleanPlayers=players.filter(p=>eligible.has(p.nbaId));
   const cleanSeasons=all.filter(s=>eligible.has(s.nbaId));
   for(const p of cleanPlayers)if(p.draft_conflict)issues.push({type:'draft_conflict',nbaId:p.nbaId});
-  const missingFields=Object.fromEntries(fields.map(f=>[f,cleanPlayers.filter(p=>missing(p[f])&&!(p.draft_status==='undrafted'&&['draft_round','draft_pick'].includes(f))).length]));
+  const missingFields=Object.fromEntries(fields.map(f=>[f,cleanPlayers.filter(p=>missing(p[f])&&!(p.draft_status==='undrafted'&&['draft_year','draft_round','draft_pick'].includes(f))).length]));
   const metricCoverage=Object.fromEntries(['pts','min','ast','reb','tov','ts_pct','usg_pct','off_rating','def_rating','net_rating','poss'].map(f=>[f,cleanSeasons.filter(s=>s.perGame?.[f]!=null).length]));
   const snapshotId=hash.digest('hex').slice(0,20)+'-v1';
   const blockers=issues.filter(x=>['missing_season','conflicting_duplicate','manifest_count_mismatch','missing_player_identity','invalid_key','missing_per_game','missing_totals','games_mismatch','invalid_games','invalid_shooting_totals'].includes(x.type));
