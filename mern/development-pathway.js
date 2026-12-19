@@ -39,6 +39,15 @@ export function buildPathway(dev={}, player={}) {
     countries:list(t.countries),reportedLeagues:list(t.leagues),
     source:'Wikidata',evidence:'reported_membership',stats:null
   }));
+  for(const t of dev.verified_pre_nba_team_seasons||[]){
+    if (!t.team || !debutYear || !t.endYear || t.endYear>debutYear || t.startYear>t.endYear)continue;
+    const existing=dated.find(m=>normalize(m.name)===normalize(t.team)&&(m.startYear??m.endYear)<=t.endYear&&m.endYear>=t.startYear);
+    if(existing){
+      existing.gameEvidence=true;
+      existing.gameEvidenceSource=t.source;
+      existing.reportedLeagues=[...new Set([...existing.reportedLeagues,t.league].filter(Boolean))];
+    }else dated.push({kind:'team',category:'Non-NBA league',name:t.team,startYear:t.startYear,endYear:t.endYear,countries:[],reportedLeagues:[t.league].filter(Boolean),source:t.source,evidence:'reported_game_participation',gameEvidence:true,stats:null});
+  }
   const dedup=[...new Map(dated.map(t=>[[normalize(t.name),t.startYear,t.endYear].join('|'),t])).values()];
   dedup.sort((a,b)=>(a.startYear??a.endYear)-(b.startYear??b.endYear)||a.endYear-b.endYear||a.name.localeCompare(b.name));
   const milestones=[...dedup];

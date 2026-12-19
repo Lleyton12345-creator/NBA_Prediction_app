@@ -22,7 +22,12 @@ const positiveInt = v => /^\d+$/.test(String(v??'')) && Number(v)>0;
 const undrafted = v => /^(undrafted|not drafted)$/i.test(String(v??'').trim());
 const unknown = v => v==null || /^(|---|--|-|unknown|n\/a|na|null|none)$/i.test(String(v).trim());
 export function resolveDraft(player, development) {
+  if(development?.draft_source_conflict||development?.verification?.draft?.status==='conflict_review')return {player,conflict:true};
   const draft=development?.draft_record;
+  if(!draft&&development?.draft_status_evidence==='undrafted'){
+    if(String(player.draft_status??'').toLowerCase()==='conflicting'||String(player.draft_status??'').toLowerCase()==='drafted'||positiveInt(player.draft_round)||positiveInt(player.draft_pick))return {player,conflict:true};
+    return {player:{...player,draft_status:'undrafted',draft_year:'Undrafted',draft_round:'Undrafted',draft_pick:'Undrafted'},conflict:false};
+  }
   if (!draft || ![draft.year,draft.round,draft.pick].every(positiveInt)) return {player, conflict:false};
   const values=[draft.year,draft.round,draft.pick];
   if ([player.draft_status,...fields.map(f=>player[f])].some(undrafted) ||
@@ -39,6 +44,7 @@ async function main() {
   const {manifest,rows}=readSnapshot();
   console.log('Validated snapshot:',manifest.snapshot_id);
   console.table(manifest.qualified);
+  if(manifest.cross_source_audit)console.table(manifest.cross_source_audit.qualified_verification);
   const pathways=rows.map(p=>({...p,development_pathway:buildPathway(p)}));
   console.log('Qualifying players with pre-NBA evidence:',pathways.filter(p=>p.qualifying&&p.development_pathway.hasPreNbaEvidence).length);
   if (!process.argv.includes('--apply')) {console.log('Dry run only. Use --apply to import.');return}

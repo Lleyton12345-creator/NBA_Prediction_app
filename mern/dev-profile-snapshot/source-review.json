@@ -1,0 +1,6418 @@
+{
+  "identity_conflicts": [
+    {
+      "nbaId": "1626187",
+      "field": "basketball_reference_id",
+      "existing": "frazimi01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1628427",
+      "field": "basketball_reference_id",
+      "existing": "cancavl01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1628430",
+      "field": "basketball_reference_id",
+      "existing": "willini01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1628450",
+      "field": "basketball_reference_id",
+      "existing": "mikaer01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1628539",
+      "field": "basketball_reference_id",
+      "existing": "muldemy01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1628578",
+      "field": "basketball_reference_id",
+      "existing": "brimaam01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1628968",
+      "field": "basketball_reference_id",
+      "existing": "bowenbr02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1628981",
+      "field": "basketball_reference_id",
+      "existing": "fernabr01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1628985",
+      "field": "basketball_reference_id",
+      "existing": "hallde01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1628997",
+      "field": "basketball_reference_id",
+      "existing": "martica02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1628998",
+      "field": "basketball_reference_id",
+      "existing": "martico01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629008",
+      "field": "basketball_reference_id",
+      "existing": "portemi01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629023",
+      "field": "basketball_reference_id",
+      "existing": "washipj01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629035",
+      "field": "basketball_reference_id",
+      "existing": "edwarca01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629044",
+      "field": "basketball_reference_id",
+      "existing": "pondssh01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629048",
+      "field": "basketball_reference_id",
+      "existing": "bitadgo01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629052",
+      "field": "basketball_reference_id",
+      "existing": "brissos01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629056",
+      "field": "basketball_reference_id",
+      "existing": "daviste02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629060",
+      "field": "basketball_reference_id",
+      "existing": "hachiru01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629065",
+      "field": "basketball_reference_id",
+      "existing": "bowmaky01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629076",
+      "field": "basketball_reference_id",
+      "existing": "cookty01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629103",
+      "field": "basketball_reference_id",
+      "existing": "martike03",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629117",
+      "field": "basketball_reference_id",
+      "existing": "gabriwe01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629129",
+      "field": "basketball_reference_id",
+      "existing": "bluietr01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629134",
+      "field": "basketball_reference_id",
+      "existing": "nunnke01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629162",
+      "field": "basketball_reference_id",
+      "existing": "mclaujo01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629308",
+      "field": "basketball_reference_id",
+      "existing": "toscaju01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629341",
+      "field": "basketball_reference_id",
+      "existing": "phillta01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629346",
+      "field": "basketball_reference_id",
+      "existing": "smailal01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629597",
+      "field": "basketball_reference_id",
+      "existing": "cheatzy01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629598",
+      "field": "basketball_reference_id",
+      "existing": "clemoch01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629599",
+      "field": "basketball_reference_id",
+      "existing": "coffeam01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629605",
+      "field": "basketball_reference_id",
+      "existing": "fallta01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629606",
+      "field": "basketball_reference_id",
+      "existing": "frankro01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629607",
+      "field": "basketball_reference_id",
+      "existing": "harpeja01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629608",
+      "field": "basketball_reference_id",
+      "existing": "hernade01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629610",
+      "field": "basketball_reference_id",
+      "existing": "jeffrda01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629611",
+      "field": "basketball_reference_id",
+      "existing": "mannte01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629620",
+      "field": "basketball_reference_id",
+      "existing": "robinju01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629621",
+      "field": "basketball_reference_id",
+      "existing": "shayoma01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629622",
+      "field": "basketball_reference_id",
+      "existing": "strusma01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629623",
+      "field": "basketball_reference_id",
+      "existing": "wiggili01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629625",
+      "field": "basketball_reference_id",
+      "existing": "wrighju02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629626",
+      "field": "basketball_reference_id",
+      "existing": "bolbo01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629627",
+      "field": "basketball_reference_id",
+      "existing": "willizi01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629628",
+      "field": "basketball_reference_id",
+      "existing": "barrerj01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629629",
+      "field": "basketball_reference_id",
+      "existing": "reddica01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629630",
+      "field": "basketball_reference_id",
+      "existing": "moranja01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629631",
+      "field": "basketball_reference_id",
+      "existing": "huntede01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629632",
+      "field": "basketball_reference_id",
+      "existing": "whiteco01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629633",
+      "field": "basketball_reference_id",
+      "existing": "culveja01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629634",
+      "field": "basketball_reference_id",
+      "existing": "clarkbr01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629635",
+      "field": "basketball_reference_id",
+      "existing": "doumbse01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629636",
+      "field": "basketball_reference_id",
+      "existing": "garlada01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629637",
+      "field": "basketball_reference_id",
+      "existing": "hayesja02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629638",
+      "field": "basketball_reference_id",
+      "existing": "alexani01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629639",
+      "field": "basketball_reference_id",
+      "existing": "herroty01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629640",
+      "field": "basketball_reference_id",
+      "existing": "johnske04",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629641",
+      "field": "basketball_reference_id",
+      "existing": "langfro01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629642",
+      "field": "basketball_reference_id",
+      "existing": "littlna01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629643",
+      "field": "basketball_reference_id",
+      "existing": "okekech01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629644",
+      "field": "basketball_reference_id",
+      "existing": "okpalkz01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629645",
+      "field": "basketball_reference_id",
+      "existing": "porteke02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629647",
+      "field": "basketball_reference_id",
+      "existing": "bazleda01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629648",
+      "field": "basketball_reference_id",
+      "existing": "bonejo01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629649",
+      "field": "basketball_reference_id",
+      "existing": "brazdig01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629650",
+      "field": "basketball_reference_id",
+      "existing": "brownmo01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629651",
+      "field": "basketball_reference_id",
+      "existing": "claxtni01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629652",
+      "field": "basketball_reference_id",
+      "existing": "dortlu01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629655",
+      "field": "basketball_reference_id",
+      "existing": "gaffoda01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629657",
+      "field": "basketball_reference_id",
+      "existing": "guyky01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629658",
+      "field": "basketball_reference_id",
+      "existing": "hoardja01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629659",
+      "field": "basketball_reference_id",
+      "existing": "hortota01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629660",
+      "field": "basketball_reference_id",
+      "existing": "jeromty01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629661",
+      "field": "basketball_reference_id",
+      "existing": "johnsca02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629662",
+      "field": "basketball_reference_id",
+      "existing": "kabenmf01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629665",
+      "field": "basketball_reference_id",
+      "existing": "lecquja01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629667",
+      "field": "basketball_reference_id",
+      "existing": "mcdanja01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629668",
+      "field": "basketball_reference_id",
+      "existing": "norveza01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629669",
+      "field": "basketball_reference_id",
+      "existing": "nowelja01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629671",
+      "field": "basketball_reference_id",
+      "existing": "onimi01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629672",
+      "field": "basketball_reference_id",
+      "existing": "pascher01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629673",
+      "field": "basketball_reference_id",
+      "existing": "poolejo01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629676",
+      "field": "basketball_reference_id",
+      "existing": "robyis01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629677",
+      "field": "basketball_reference_id",
+      "existing": "samanlu01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629678",
+      "field": "basketball_reference_id",
+      "existing": "schofad01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629680",
+      "field": "basketball_reference_id",
+      "existing": "thybuma01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629682",
+      "field": "basketball_reference_id",
+      "existing": "watertr01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629683",
+      "field": "basketball_reference_id",
+      "existing": "weathqu01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629684",
+      "field": "basketball_reference_id",
+      "existing": "willigr01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629685",
+      "field": "basketball_reference_id",
+      "existing": "windldy01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629686",
+      "field": "basketball_reference_id",
+      "existing": "sirvyde01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629690",
+      "field": "basketball_reference_id",
+      "existing": "mokokad01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629713",
+      "field": "basketball_reference_id",
+      "existing": "jamesju01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629714",
+      "field": "basketball_reference_id",
+      "existing": "brantja01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629717",
+      "field": "basketball_reference_id",
+      "existing": "brookar01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629719",
+      "field": "basketball_reference_id",
+      "existing": "cacokde01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629723",
+      "field": "basketball_reference_id",
+      "existing": "konchjo01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629724",
+      "field": "basketball_reference_id",
+      "existing": "lawvi01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629725",
+      "field": "basketball_reference_id",
+      "existing": "martije02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629726",
+      "field": "basketball_reference_id",
+      "existing": "mathega01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629729",
+      "field": "basketball_reference_id",
+      "existing": "reavejo02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629731",
+      "field": "basketball_reference_id",
+      "existing": "wadede01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629734",
+      "field": "basketball_reference_id",
+      "existing": "alexaky01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629735",
+      "field": "basketball_reference_id",
+      "existing": "silvach01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629738",
+      "field": "basketball_reference_id",
+      "existing": "poirivi01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629739",
+      "field": "basketball_reference_id",
+      "existing": "howarwi01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629741",
+      "field": "basketball_reference_id",
+      "existing": "gudurma01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629742",
+      "field": "basketball_reference_id",
+      "existing": "kiddst01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629744",
+      "field": "basketball_reference_id",
+      "existing": "thomama02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629745",
+      "field": "basketball_reference_id",
+      "existing": "owensta01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629750",
+      "field": "basketball_reference_id",
+      "existing": "greenja02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629751",
+      "field": "basketball_reference_id",
+      "existing": "mathida01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629752",
+      "field": "basketball_reference_id",
+      "existing": "morgaju01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629755",
+      "field": "basketball_reference_id",
+      "existing": "graveha01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629760",
+      "field": "basketball_reference_id",
+      "existing": "moonema01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "1629833",
+      "field": "basketball_reference_id",
+      "existing": "blevike01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "201195",
+      "field": "basketball_reference_id",
+      "existing": "hillhe02",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "201987",
+      "field": "basketball_reference_id",
+      "existing": "vadenro01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "201998",
+      "field": "basketball_reference_id",
+      "existing": "jerrecu01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "202067",
+      "field": "basketball_reference_id",
+      "existing": "simpsdi01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "202070",
+      "field": "basketball_reference_id",
+      "existing": "gaffnto01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "202221",
+      "field": "basketball_reference_id",
+      "existing": "butchbr01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "202238",
+      "field": "basketball_reference_id",
+      "existing": "hasbrke01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "202358",
+      "field": "basketball_reference_id",
+      "existing": "whitete01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "202364",
+      "field": "basketball_reference_id",
+      "existing": "butleda03",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "202375",
+      "field": "basketball_reference_id",
+      "existing": "rollema01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "202392",
+      "field": "basketball_reference_id",
+      "existing": "blakema01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "203583",
+      "field": "basketball_reference_id",
+      "existing": "gaddyab01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "203658",
+      "field": "basketball_reference_id",
+      "existing": "pelleno01",
+      "candidate": [
+        "NA"
+      ]
+    },
+    {
+      "nbaId": "986",
+      "field": "basketball_reference_id",
+      "existing": "mannma01",
+      "candidate": [
+        "NA"
+      ]
+    }
+  ],
+  "qualifying_needing_review": [
+    {
+      "nbaId": "1000",
+      "name": "Shandon Anderson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101106",
+      "name": "Andrew Bogut",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101111",
+      "name": "Charlie Villanueva",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101112",
+      "name": "Channing Frye",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101114",
+      "name": "Deron Williams",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101119",
+      "name": "Rashad McCants",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101120",
+      "name": "Antoine Wright",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101127",
+      "name": "Jarrett Jack",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101128",
+      "name": "Francisco Garcia",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101129",
+      "name": "Luther Head",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101143",
+      "name": "Travis Diener",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101144",
+      "name": "Von Wafer",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101146",
+      "name": "Roko Ukic",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "101158",
+      "name": "Orien Greene",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101160",
+      "name": "Lawrence Roberts",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101162",
+      "name": "Marcin Gortat",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "101179",
+      "name": "Ronnie Price",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101182",
+      "name": "Donell Taylor",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101183",
+      "name": "Shavlik Randolph",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101189",
+      "name": "James Singleton",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101198",
+      "name": "Will Bynum",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101211",
+      "name": "Stephen Graham",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101214",
+      "name": "Jawad Williams",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101249",
+      "name": "John Lucas III",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "101261",
+      "name": "Andre Owens",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1065",
+      "name": "Erick Strickland",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1088",
+      "name": "Chucky Atkins",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "109",
+      "name": "Robert Horry",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1112",
+      "name": "Ben Wallace",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "136",
+      "name": "P.J. Brown",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1442",
+      "name": "Zeljko Rebraca",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1477",
+      "name": "Bruce Bowen",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1495",
+      "name": "Tim Duncan",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "15",
+      "name": "Eric Piatkowski",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1503",
+      "name": "Tracy McGrady",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1515",
+      "name": "Anthony Parker",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1517",
+      "name": "Bobby Jackson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1531",
+      "name": "Marc Jackson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1533",
+      "name": "Anthony Johnson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1536",
+      "name": "Stephen Jackson",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1548",
+      "name": "Mark Blount",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1607",
+      "name": "Troy Hudson",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626143",
+      "name": "Jahlil Okafor",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626144",
+      "name": "Emmanuel Mudiay",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626150",
+      "name": "Andrew Harrison",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626155",
+      "name": "Sam Dekker",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626156",
+      "name": "D'Angelo Russell",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626157",
+      "name": "Karl-Anthony Towns",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1626158",
+      "name": "Richaun Holmes",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626162",
+      "name": "Kelly Oubre Jr.",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626168",
+      "name": "Trey Lyles",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626169",
+      "name": "Stanley Johnson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1626170",
+      "name": "Jerian Grant",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626172",
+      "name": "Kevon Looney",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626173",
+      "name": "Rashad Vaughn",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626174",
+      "name": "Christian Wood",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626177",
+      "name": "Dakari Johnson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626179",
+      "name": "Terry Rozier",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626185",
+      "name": "Jarell Martin",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626188",
+      "name": "Quinn Cook",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626196",
+      "name": "Josh Richardson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626202",
+      "name": "Joe Young",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626203",
+      "name": "Treveon Graham",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1626208",
+      "name": "Keifer Sykes",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626210",
+      "name": "Alan Williams",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626220",
+      "name": "Royce O'Neale",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1626245",
+      "name": "Cristiano Felicio",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1626246",
+      "name": "Boban Marjanovic",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1626254",
+      "name": "Maurice Ndour",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1627732",
+      "name": "Ben Simmons",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627734",
+      "name": "Domantas Sabonis",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1627745",
+      "name": "Damian Jones",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627746",
+      "name": "Skal Labissiere",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627747",
+      "name": "Caris LeVert",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627748",
+      "name": "Thon Maker",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627750",
+      "name": "Jamal Murray",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627752",
+      "name": "Taurean Prince",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627756",
+      "name": "Denzel Valentine",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627759",
+      "name": "Jaylen Brown",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627761",
+      "name": "DeAndre' Bembry",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627763",
+      "name": "Malcolm Brogdon",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1627767",
+      "name": "Cheick Diallo",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627774",
+      "name": "Jake Layman",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1627777",
+      "name": "Georges Niang",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627780",
+      "name": "Gary Payton II",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1627782",
+      "name": "Wayne Selden",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627786",
+      "name": "Troy Williams",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627812",
+      "name": "Yogi Ferrell",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627814",
+      "name": "Damion Lee",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627815",
+      "name": "Sheldon Mac",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627819",
+      "name": "Isaiah Taylor",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627824",
+      "name": "Guerschon Yabusele",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1627827",
+      "name": "Dorian Finney-Smith",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627852",
+      "name": "Nicolas Brussino",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1627853",
+      "name": "Ryan Arcidiacono",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1627854",
+      "name": "Bryn Forbes",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627863",
+      "name": "Danuel House Jr.",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627875",
+      "name": "Marcus Georges-Hunt",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627884",
+      "name": "Derrick Jones Jr.",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627885",
+      "name": "Shaquille Harrison",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1627936",
+      "name": "Alex Caruso",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628021",
+      "name": "David Nwaba",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628035",
+      "name": "Alfonzo McKinnie",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628367",
+      "name": "Josh Jackson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628368",
+      "name": "De'Aaron Fox",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628369",
+      "name": "Jayson Tatum",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628370",
+      "name": "Malik Monk",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628371",
+      "name": "Jonathan Isaac",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628372",
+      "name": "Dennis Smith Jr.",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628373",
+      "name": "Frank Ntilikina",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628374",
+      "name": "Lauri Markkanen",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628378",
+      "name": "Donovan Mitchell",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628380",
+      "name": "Zach Collins",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628381",
+      "name": "John Collins",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628385",
+      "name": "Harry Giles III",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628386",
+      "name": "Jarrett Allen",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628389",
+      "name": "Bam Adebayo",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628390",
+      "name": "Terrance Ferguson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628395",
+      "name": "Jordan Bell",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628397",
+      "name": "Ivan Rabb",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628398",
+      "name": "Kyle Kuzma",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628407",
+      "name": "Dwayne Bacon",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628411",
+      "name": "Wes Iwundu",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628413",
+      "name": "Jonah Bolden",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628414",
+      "name": "Sindarius Thornwell",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628418",
+      "name": "Thomas Bryant",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628420",
+      "name": "Monte Morris",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628422",
+      "name": "Damyean Dotson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628432",
+      "name": "Davon Reed",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628436",
+      "name": "Luke Kornet",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628455",
+      "name": "Mike James",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1628462",
+      "name": "Milos Teodosic",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1628469",
+      "name": "Antonio Blakeney",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628539",
+      "name": "Mychal Mulder",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628963",
+      "name": "Marvin Bagley III",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628966",
+      "name": "Keita Bates-Diop",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628969",
+      "name": "Mikal Bridges",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628970",
+      "name": "Miles Bridges",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628973",
+      "name": "Jalen Brunson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628975",
+      "name": "Jevon Carter",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628977",
+      "name": "Hamidou Diallo",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628983",
+      "name": "Shai Gilgeous-Alexander",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628984",
+      "name": "Devonte' Graham",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628988",
+      "name": "Aaron Holiday",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1628989",
+      "name": "Kevin Huerter",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628991",
+      "name": "Jaren Jackson Jr.",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628997",
+      "name": "Caleb Martin",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1628998",
+      "name": "Cody Martin",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629001",
+      "name": "De'Anthony Melton",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629003",
+      "name": "Shake Milton",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629010",
+      "name": "Jerome Robinson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629014",
+      "name": "Anfernee Simons",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629016",
+      "name": "Omari Spellman",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629022",
+      "name": "Lonnie Walker IV",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629026",
+      "name": "Kenrich Williams",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629027",
+      "name": "Trae Young",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629028",
+      "name": "Deandre Ayton",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629033",
+      "name": "Theo Pinson",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629056",
+      "name": "Terence Davis",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629057",
+      "name": "Robert Williams III",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629111",
+      "name": "Jock Landale",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629117",
+      "name": "Wenyen Gabriel",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629121",
+      "name": "Jaylen Adams",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629126",
+      "name": "Deonte Burton",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629134",
+      "name": "Kendrick Nunn",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629139",
+      "name": "Yuta Watanabe",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629151",
+      "name": "Ryan Broekhoff",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629162",
+      "name": "Jordan McLaughlin",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629216",
+      "name": "Gabe Vincent",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629234",
+      "name": "Drew Eubanks",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629598",
+      "name": "Chris Clemons",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629614",
+      "name": "Andrew Nembhard",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629628",
+      "name": "RJ Barrett",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629633",
+      "name": "Jarrett Culver",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629637",
+      "name": "Jaxson Hayes",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629638",
+      "name": "Nickeil Alexander-Walker",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629639",
+      "name": "Tyler Herro",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629640",
+      "name": "Keldon Johnson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629642",
+      "name": "Nassir Little",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629644",
+      "name": "KZ Okpala",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629650",
+      "name": "Moses Brown",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629656",
+      "name": "Quentin Grimes",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629660",
+      "name": "Ty Jerome",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629662",
+      "name": "Mfiondu Kabengele",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629667",
+      "name": "Jalen McDaniels",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629672",
+      "name": "Eric Paschall",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629674",
+      "name": "Neemias Queta",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629678",
+      "name": "Admiral Schofield",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629680",
+      "name": "Matisse Thybulle",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629684",
+      "name": "Grant Williams",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1629713",
+      "name": "Justin James",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629723",
+      "name": "John Konchar",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1629740",
+      "name": "Nicolo Melli",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1630",
+      "name": "Mikki Moore",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1630166",
+      "name": "Deni Avdija",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630168",
+      "name": "Onyeka Okongwu",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630171",
+      "name": "Isaac Okoro",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630173",
+      "name": "Precious Achiuwa",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630178",
+      "name": "Tyrese Maxey",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630180",
+      "name": "Saddiq Bey",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630183",
+      "name": "Jaden McDaniels",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630188",
+      "name": "Jalen Smith",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630192",
+      "name": "Zeke Nnaji",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630202",
+      "name": "Payton Pritchard",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630205",
+      "name": "Lamar Stevens",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1630209",
+      "name": "Omer Yurtseven",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1630233",
+      "name": "Nathan Knight",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1630237",
+      "name": "Anthony Lamb",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1630256",
+      "name": "Jae'Sean Tate",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630264",
+      "name": "Anthony Gill",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1630311",
+      "name": "Pat Spencer",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1630314",
+      "name": "Brandon Williams",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1630529",
+      "name": "Herbert Jones",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630534",
+      "name": "Ochai Agbaji",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630536",
+      "name": "Sharife Cooper",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630551",
+      "name": "Justin Champagnie",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1630552",
+      "name": "Jalen Johnson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630560",
+      "name": "Cam Thomas",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630572",
+      "name": "Sandro Mamukelashvili",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630573",
+      "name": "Sam Hauser",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1630574",
+      "name": "Ariel Hukporti",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630577",
+      "name": "Julian Champagnie",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630583",
+      "name": "Santi Aldama",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1630590",
+      "name": "Scotty Pippen Jr.",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630592",
+      "name": "Jalen Wilson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630596",
+      "name": "Evan Mobley",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630619",
+      "name": "Moussa Cissé",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1630639",
+      "name": "A.J. Lawson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630658",
+      "name": "Colin Castleton",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1630679",
+      "name": "Ethan Thompson",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1630695",
+      "name": "Micah Potter",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1630702",
+      "name": "Jaden Hardy",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1630811",
+      "name": "Keaton Wallace",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1631093",
+      "name": "Jaden Ivey",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1631101",
+      "name": "Shaedon Sharpe",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1631106",
+      "name": "Tari Eason",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631109",
+      "name": "Mark Williams",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631110",
+      "name": "Jeremy Sochan",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631111",
+      "name": "Wendell Moore Jr.",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631113",
+      "name": "Kennedy Chandler",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631114",
+      "name": "Jalen Williams",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631116",
+      "name": "Patrick Baldwin Jr.",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631117",
+      "name": "Walker Kessler",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631126",
+      "name": "Caleb Love",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1631131",
+      "name": "Oscar Tshiebwe",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1631133",
+      "name": "Jabari Walker",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631157",
+      "name": "Ryan Rollins",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631159",
+      "name": "Leonard Miller",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631170",
+      "name": "Jaime Jaquez Jr.",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1631172",
+      "name": "Ousmane Dieng",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631199",
+      "name": "Ron Harper Jr.",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1631212",
+      "name": "Peyton Watson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631213",
+      "name": "Tyrese Martin",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631221",
+      "name": "Collin Gillespie",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1631222",
+      "name": "Jake LaRavia",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631243",
+      "name": "Mouhamed Gueye",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631248",
+      "name": "Baylor Scheierman",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631250",
+      "name": "Pete Nance",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1631321",
+      "name": "Sidy Cissoko",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631323",
+      "name": "Simone Fontecchio",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1631342",
+      "name": "Daeqwon Plowden",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1631457",
+      "name": "Alex Morales",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641705",
+      "name": "Victor Wembanyama",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641706",
+      "name": "Brandon Miller",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641712",
+      "name": "Rayan Rupert",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641716",
+      "name": "Jarace Walker",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641724",
+      "name": "Jett Howard",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641730",
+      "name": "Noah Clowney",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641736",
+      "name": "Reece Beekman",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641737",
+      "name": "Adem Bona",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641741",
+      "name": "Ricky Council IV",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641744",
+      "name": "Zach Edey",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1641745",
+      "name": "Adam Flagler",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641747",
+      "name": "DaRon Holmes II",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641750",
+      "name": "Ryan Kalkbrenner",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641757",
+      "name": "Jordan Miller",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641761",
+      "name": "Grant Nelson",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641763",
+      "name": "Julian Phillips",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1641772",
+      "name": "Nae'Qwan Tomlin",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641778",
+      "name": "Leaky Black",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641790",
+      "name": "PJ Hall",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641807",
+      "name": "Norchad Omier",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641854",
+      "name": "Craig Porter Jr.",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641869",
+      "name": "Malachi Smith",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641871",
+      "name": "Duop Reath",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641989",
+      "name": "Elijah Harkless",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1641998",
+      "name": "Trey Jemison III",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642066",
+      "name": "Myron Gardner",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642261",
+      "name": "Dalton Knecht",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642262",
+      "name": "Cody Williams",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642266",
+      "name": "Ja'Kobe Walter",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642269",
+      "name": "Devin Carter",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1642271",
+      "name": "Kyle Filipowski",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642273",
+      "name": "Kyshawn George",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642274",
+      "name": "Yves Missi",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642277",
+      "name": "Johnny Furphy",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642281",
+      "name": "Jaylon Tyson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642284",
+      "name": "Alex Karaban",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642345",
+      "name": "Oso Ighodaro",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642346",
+      "name": "Ryan Dunn",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642347",
+      "name": "Jamal Shead",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642348",
+      "name": "Justin Edwards",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642349",
+      "name": "Ajay Mitchell",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642352",
+      "name": "Keshad Johnson",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642354",
+      "name": "KJ Simpson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642357",
+      "name": "David Jones Garcia",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642382",
+      "name": "Branden Carlson",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642383",
+      "name": "Walter Clayton Jr.",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642384",
+      "name": "Isaiah Crawford",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642389",
+      "name": "Zyon Pullin",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642394",
+      "name": "Baba Miller",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642400",
+      "name": "Tristan Enaruna",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642403",
+      "name": "Isaac Jones",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642419",
+      "name": "Jamison Battle",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642434",
+      "name": "Riley Minix",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642449",
+      "name": "Tolu Smith",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642450",
+      "name": "Daniss Jenkins",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642461",
+      "name": "Spencer Jones",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642484",
+      "name": "RayJ Dennis",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642502",
+      "name": "Malevy Leons",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642843",
+      "name": "Cooper Flagg",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1642844",
+      "name": "Dylan Harper",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1642848",
+      "name": "Tre Johnson",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1642854",
+      "name": "Asa Newell",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642859",
+      "name": "Jase Richardson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642865",
+      "name": "Yaxel Lendeborg",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642876",
+      "name": "Adou Thiero",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642880",
+      "name": "Kam Jones",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642882",
+      "name": "Julian Reese",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642910",
+      "name": "John Tonje",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642920",
+      "name": "Kobe Sanders",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642928",
+      "name": "Dylan Cardwell",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642942",
+      "name": "Jahmai Mashack",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1642948",
+      "name": "Ryan Nembhard",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642959",
+      "name": "Chris Youngblood",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1642962",
+      "name": "Drake Powell",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643018",
+      "name": "LJ Cryer",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1643022",
+      "name": "Jaden Akins",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643024",
+      "name": "Chris Mañon",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1643052",
+      "name": "Chaney Johnson",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1643133",
+      "name": "Lawson Lovering",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1643257",
+      "name": "Jayson Kent",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1643407",
+      "name": "AJ Dybantsa",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643409",
+      "name": "Cameron Boozer",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643412",
+      "name": "Kingston Flemings",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643417",
+      "name": "Nate Ament",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643418",
+      "name": "Cameron Carr",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643510",
+      "name": "Karim López",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643520",
+      "name": "Koa Peat",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643542",
+      "name": "Tarris Reed Jr.",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643544",
+      "name": "Zuby Ejiofor",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643552",
+      "name": "Braden Smith",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643576",
+      "name": "Maliq Brown",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643591",
+      "name": "Tobe Awaka",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643624",
+      "name": "Bryce Hopkins",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1643637",
+      "name": "Jaylin Sellers",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "1643813",
+      "name": "Alpha Diallo",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1709",
+      "name": "Michael Olowokandi",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1715",
+      "name": "Jason Williams",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1729",
+      "name": "Ricky Davis",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1731",
+      "name": "Tyronn Lue",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1735",
+      "name": "Vladimir Stepania",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1737",
+      "name": "Nazr Mohammed",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1738",
+      "name": "Ansu Sesay",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1740",
+      "name": "Rashard Lewis",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1742",
+      "name": "Shammond Williams",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1744",
+      "name": "Jerome James",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1747",
+      "name": "Rafer Alston",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1751",
+      "name": "Jahidi White",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1766",
+      "name": "Maceo Baston",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1853",
+      "name": "Anthony Carter",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1863",
+      "name": "Earl Boykins",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1883",
+      "name": "Steve Francis",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "1885",
+      "name": "Lamar Odom",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1888",
+      "name": "Richard Hamilton",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1891",
+      "name": "Jason Terry",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1899",
+      "name": "James Posey",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1904",
+      "name": "Devean George",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1908",
+      "name": "Jumaine Jones",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1934",
+      "name": "Rodney Buford",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1952",
+      "name": "Raja Bell",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "1985",
+      "name": "Zendon Hamilton",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "200746",
+      "name": "LaMarcus Aldridge",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200747",
+      "name": "Adam Morrison",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200748",
+      "name": "Tyrus Thomas",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200756",
+      "name": "Hilton Armstrong",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "200759",
+      "name": "Cedric Simmons",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200760",
+      "name": "Rodney Carney",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "200763",
+      "name": "Quincy Douby",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200765",
+      "name": "Rajon Rondo",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200766",
+      "name": "Marcus Williams",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200767",
+      "name": "Josh Boone",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200770",
+      "name": "Jordan Farmar",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200771",
+      "name": "Sergio Rodriguez",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "200781",
+      "name": "Paul Davis",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "200782",
+      "name": "P.J. Tucker",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200786",
+      "name": "David Noel",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200789",
+      "name": "Daniel Gibson",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200793",
+      "name": "Dee Brown",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200794",
+      "name": "Paul Millsap",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200796",
+      "name": "Leon Powe",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "200801",
+      "name": "Hassan Adams",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200810",
+      "name": "Allan Ray",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200814",
+      "name": "Tarence Kinsey",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "200816",
+      "name": "Jorge Garbajosa",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "200835",
+      "name": "Walter Herrmann",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "201142",
+      "name": "Kevin Durant",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201144",
+      "name": "Mike Conley",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201145",
+      "name": "Jeff Green",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201149",
+      "name": "Joakim Noah",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201151",
+      "name": "Acie Law",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201152",
+      "name": "Thaddeus Young",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201155",
+      "name": "Rodney Stuckey",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201159",
+      "name": "Javaris Crittenton",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201161",
+      "name": "Daequan Cook",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201166",
+      "name": "Aaron Brooks",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201168",
+      "name": "Tiago Splitter",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201169",
+      "name": "Alando Tucker",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201171",
+      "name": "Carl Landry",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201172",
+      "name": "Gabe Pruitt",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201176",
+      "name": "Jermareo Davidson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201178",
+      "name": "Kyrylo Fesenko",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201187",
+      "name": "Dominic McGuire",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201189",
+      "name": "Aaron Gray",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201196",
+      "name": "Ramon Sessions",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201199",
+      "name": "DJ Strawberry",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201238",
+      "name": "Mario West",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201274",
+      "name": "Ivan Johnson",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201446",
+      "name": "Mike Taylor",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201563",
+      "name": "Michael Beasley",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201570",
+      "name": "Joe Alexander",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201571",
+      "name": "D.J. Augustin",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201573",
+      "name": "Jerryd Bayless",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201575",
+      "name": "Brandon Rush",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201576",
+      "name": "Anthony Randolph",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201578",
+      "name": "Marreese Speights",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201580",
+      "name": "JaVale McGee",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201581",
+      "name": "JJ Hickson",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201588",
+      "name": "George Hill",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201599",
+      "name": "DeAndre Jordan",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201601",
+      "name": "Luc Mbah a Moute",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201627",
+      "name": "Anthony Morrow",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201628",
+      "name": "Bobby Brown",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201805",
+      "name": "Chris Hunter",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201814",
+      "name": "Gary Forbes",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201858",
+      "name": "Cartier Martin",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201880",
+      "name": "Greg Stiemsma",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201936",
+      "name": "Tyreke Evans",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201941",
+      "name": "Jordan Hill",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201943",
+      "name": "Brandon Jennings",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201945",
+      "name": "Gerald Henderson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201946",
+      "name": "Tyler Hansbrough",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201951",
+      "name": "Ty Lawson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201953",
+      "name": "Eric Maynor",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201956",
+      "name": "Omri Casspi",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201960",
+      "name": "DeMarre Carroll",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201961",
+      "name": "Wayne Ellington",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201970",
+      "name": "Sam Young",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201971",
+      "name": "DeJuan Blair",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201972",
+      "name": "Jon Brockman",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "201973",
+      "name": "Jonas Jerebko",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "201976",
+      "name": "Patrick Beverley",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202083",
+      "name": "Wesley Matthews",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "202087",
+      "name": "Alonzo Gee",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202091",
+      "name": "Dionte Christmas",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202130",
+      "name": "Reggie Williams",
+      "fields": {
+        "college": "review_differing_lists",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "202322",
+      "name": "John Wall",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202324",
+      "name": "Derrick Favors",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202327",
+      "name": "Ekpe Udoh",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202328",
+      "name": "Greg Monroe",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202331",
+      "name": "Paul George",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202332",
+      "name": "Cole Aldrich",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202333",
+      "name": "Xavier Henry",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202337",
+      "name": "Luke Babbitt",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202339",
+      "name": "Eric Bledsoe",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202340",
+      "name": "Avery Bradley",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202341",
+      "name": "James Anderson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202344",
+      "name": "Trevor Booker",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202348",
+      "name": "Jordan Crawford",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202354",
+      "name": "Dexter Pittman",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202355",
+      "name": "Hassan Whiteside",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202356",
+      "name": "Armon Johnson",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202382",
+      "name": "Derrick Caracter",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202386",
+      "name": "Ben Uzoh",
+      "fields": {
+        "birth_date": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202388",
+      "name": "Donald Sloan",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202389",
+      "name": "Timofey Mozgov",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202390",
+      "name": "Gary Neal",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202396",
+      "name": "Samardo Samuels",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202399",
+      "name": "Jeff Adrien",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "202407",
+      "name": "Elijah Millsap",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202419",
+      "name": "Chris Johnson",
+      "fields": {
+        "birth_date": "conflict_review",
+        "high_school": "review_differing_lists",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "202498",
+      "name": "Lance Thomas",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202682",
+      "name": "Derrick Williams",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202684",
+      "name": "Tristan Thompson",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202688",
+      "name": "Brandon Knight",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202690",
+      "name": "Jimmer Fredette",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202695",
+      "name": "Kawhi Leonard",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202696",
+      "name": "Nikola Vučević",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202697",
+      "name": "Iman Shumpert",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202698",
+      "name": "Chris Singleton",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202699",
+      "name": "Tobias Harris",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202704",
+      "name": "Reggie Jackson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202706",
+      "name": "Jordan Hamilton",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202708",
+      "name": "Norris Cole",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202709",
+      "name": "Cory Joseph",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202719",
+      "name": "Jeremy Tyler",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202725",
+      "name": "Josh Harrellson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202726",
+      "name": "Andrew Goudelock",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202730",
+      "name": "Lavoy Allen",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "202734",
+      "name": "E'Twaun Moore",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202738",
+      "name": "Isaiah Thomas",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202809",
+      "name": "Cory Higgins",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202954",
+      "name": "Brad Wanamaker",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "202962",
+      "name": "Greg Smith",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203076",
+      "name": "Anthony Davis",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203078",
+      "name": "Bradley Beal",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203079",
+      "name": "Dion Waiters",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203080",
+      "name": "Thomas Robinson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203083",
+      "name": "Andre Drummond",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203086",
+      "name": "Meyers Leonard",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203087",
+      "name": "Jeremy Lamb",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203088",
+      "name": "Kendall Marshall",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203090",
+      "name": "Maurice Harkless",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203098",
+      "name": "John Jenkins",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2031",
+      "name": "Stromile Swift",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203100",
+      "name": "Tony Wroten",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203107",
+      "name": "Tomas Satoransky",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203112",
+      "name": "Quincy Acy",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203113",
+      "name": "Quincy Miller",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203114",
+      "name": "Khris Middleton",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203115",
+      "name": "Will Barton",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203118",
+      "name": "Mike Scott",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203119",
+      "name": "Kim English",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203124",
+      "name": "Kyle O'Quinn",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203128",
+      "name": "Furkan Aldemir",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203138",
+      "name": "Hollis Thompson",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203141",
+      "name": "Mirza Teletovic",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203142",
+      "name": "Chris Copeland",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203148",
+      "name": "Brian Roberts",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203187",
+      "name": "Chris Johnson",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "203197",
+      "name": "Diante Garrett",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203199",
+      "name": "DeQuan Jones",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2032",
+      "name": "Darius Miles",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203457",
+      "name": "Nerlens Noel",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203458",
+      "name": "Alex Len",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203459",
+      "name": "Allen Crabbe",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203460",
+      "name": "Andre Roberson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203461",
+      "name": "Anthony Bennett",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203464",
+      "name": "Brandon Paul",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203471",
+      "name": "Dennis Schröder",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203475",
+      "name": "Erick Green",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203476",
+      "name": "Gorgui Dieng",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203482",
+      "name": "Kelly Olynyk",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203487",
+      "name": "Michael Carter-Williams",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203488",
+      "name": "Mike Muscala",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203489",
+      "name": "Nate Wolters",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203492",
+      "name": "Ray McCallum",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203498",
+      "name": "Shabazz Muhammad",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203500",
+      "name": "Steven Adams",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203501",
+      "name": "Tim Hardaway Jr.",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203503",
+      "name": "Tony Snell",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203506",
+      "name": "Victor Oladipo",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203508",
+      "name": "Sergey Karasev",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203512",
+      "name": "Lucas Nogueira",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203516",
+      "name": "James Ennis III",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203521",
+      "name": "Matthew Dellavedova",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203539",
+      "name": "Gal Mekel",
+      "fields": {
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "203545",
+      "name": "Miroslav Raduljica",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203585",
+      "name": "Rodney McGruder",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203613",
+      "name": "Jonathon Simmons",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203710",
+      "name": "C.J. Williams",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203798",
+      "name": "PJ Hairston",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203894",
+      "name": "Shabazz Napier",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203897",
+      "name": "Zach LaVine",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2039",
+      "name": "Keyon Dooling",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203900",
+      "name": "Markel Brown",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203901",
+      "name": "Elfrid Payton",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203902",
+      "name": "Semaj Christon",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203903",
+      "name": "Jordan Clarkson",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203909",
+      "name": "KJ McDaniels",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "203915",
+      "name": "Spencer Dinwiddie",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203917",
+      "name": "Nik Stauskas",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203920",
+      "name": "Khem Birch",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203921",
+      "name": "Cleanthony Early",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203924",
+      "name": "Jerami Grant",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203930",
+      "name": "Sean Kilpatrick",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203933",
+      "name": "T.J. Warren",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203934",
+      "name": "Lamar Patterson",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203935",
+      "name": "Marcus Smart",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203937",
+      "name": "Kyle Anderson",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203943",
+      "name": "Noah Vonleh",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203944",
+      "name": "Julius Randle",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203949",
+      "name": "James Michael McAdoo",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203952",
+      "name": "Andrew Wiggins",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203956",
+      "name": "Mitch McGary",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203957",
+      "name": "Dante Exum",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203960",
+      "name": "JaKarr Sampson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203961",
+      "name": "Eric Moreland",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "203962",
+      "name": "Josh Huestis",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "204020",
+      "name": "Tyler Johnson",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "204025",
+      "name": "Tim Frazier",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "204028",
+      "name": "Tarik Black",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "204037",
+      "name": "Travis Wear",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "204038",
+      "name": "Langston Galloway",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "204060",
+      "name": "Joe Ingles",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2045",
+      "name": "Hedo Turkoglu",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2047",
+      "name": "Quentin Richardson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2049",
+      "name": "Speedy Claxton",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2059",
+      "name": "Eduardo Najera",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2060",
+      "name": "Marko Jaric",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2063",
+      "name": "Jake Voskuhl",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2074",
+      "name": "Jabari Smith",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "208",
+      "name": "Sam Cassell",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "213",
+      "name": "Antonio Davis",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2137",
+      "name": "Ime Udoka",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2198",
+      "name": "Kwame Brown",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2204",
+      "name": "Eddie Griffin",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2206",
+      "name": "Rodney White",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2208",
+      "name": "Kedrick Brown",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2217",
+      "name": "Brendan Haywood",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2223",
+      "name": "Samuel Dalembert",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2229",
+      "name": "Mike James",
+      "fields": {
+        "birthplace": "conflict_review",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "2230",
+      "name": "Maurice Evans",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2239",
+      "name": "Trenton Hassell",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "224",
+      "name": "Eddie Jones",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2240",
+      "name": "Gilbert Arenas",
+      "fields": {
+        "draft": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2250",
+      "name": "Bobby Simmons",
+      "fields": {
+        "draft": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2254",
+      "name": "Loren Woods",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2366",
+      "name": "Mike Wilks",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2404",
+      "name": "Chris Wilcox",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2408",
+      "name": "Melvin Ely",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2409",
+      "name": "Marcus Haislip",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2410",
+      "name": "Fred Jones",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2412",
+      "name": "Jiri Welsch",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2416",
+      "name": "Kareem Rush",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2419",
+      "name": "Tayshaun Prince",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2421",
+      "name": "Frank Williams",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2424",
+      "name": "Dan Dickau",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2425",
+      "name": "Robert Archibald",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2427",
+      "name": "Roger Mason Jr.",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "draft": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2429",
+      "name": "Dan Gadzuric",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "draft": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2430",
+      "name": "Carlos Boozer",
+      "fields": {
+        "draft": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2431",
+      "name": "David Andersen",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2435",
+      "name": "Mario Kasun",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2437",
+      "name": "Lonny Baxter",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "draft": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2440",
+      "name": "Matt Barnes",
+      "fields": {
+        "draft": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2443",
+      "name": "Darius Songaila",
+      "fields": {
+        "draft": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2446",
+      "name": "Rasual Butler",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "draft": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2457",
+      "name": "Jannero Pargo",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "248",
+      "name": "George Lynch",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2484",
+      "name": "Devin Brown",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2546",
+      "name": "Carmelo Anthony",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2547",
+      "name": "Chris Bosh",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2548",
+      "name": "Dwyane Wade",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2549",
+      "name": "Chris Kaman",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2550",
+      "name": "Kirk Hinrich",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2551",
+      "name": "T.J. Ford",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2552",
+      "name": "Michael Sweetney",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2553",
+      "name": "Jarvis Hayes",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2561",
+      "name": "David West",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2567",
+      "name": "Brian Cook",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2570",
+      "name": "Kendrick Perkins",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2572",
+      "name": "Josh Howard",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2573",
+      "name": "Maciej Lampe",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2574",
+      "name": "Jason Kapono",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2575",
+      "name": "Luke Walton",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "258",
+      "name": "Brian Grant",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2581",
+      "name": "Steve Blake",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2605",
+      "name": "Marquis Daniels",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2668",
+      "name": "Josh Davis",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "draft": "candidate_review"
+      }
+    },
+    {
+      "nbaId": "2679",
+      "name": "Matt Carroll",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2693",
+      "name": "Keith McLeod",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2694",
+      "name": "Josh Powell",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2696",
+      "name": "Lynn Greer",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "270",
+      "name": "Horace Grant",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2733",
+      "name": "Shaun Livingston",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2734",
+      "name": "Devin Harris",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2736",
+      "name": "Luol Deng",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2745",
+      "name": "Kirk Snyder",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2748",
+      "name": "Dorell Wright",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2751",
+      "name": "Viktor Khryapa",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2754",
+      "name": "Tony Allen",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2767",
+      "name": "Royal Ivey",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2770",
+      "name": "Justin Reed",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2772",
+      "name": "Trevor Ariza",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2776",
+      "name": "Pape Sow",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2779",
+      "name": "Vassilis Spanoulis",
+      "fields": {
+        "birth_date": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2804",
+      "name": "Andres Nocioni",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "281",
+      "name": "Scott Williams",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2810",
+      "name": "Andre Brown",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "283",
+      "name": "Lindsey Hunter",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2857",
+      "name": "Andre Barrett",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "2863",
+      "name": "Damien Wilkins",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "2866",
+      "name": "Jackie Butler",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "296",
+      "name": "Rick Fox",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "299",
+      "name": "Glenn Robinson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "324",
+      "name": "Anthony Peeler",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "339",
+      "name": "Tom Gugliotta",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "361",
+      "name": "Clifford Robinson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "369",
+      "name": "Charlie Ward",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "383",
+      "name": "Kendall Gill",
+      "fields": {
+        "birthplace": "conflict_review",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "384",
+      "name": "Calbert Cheaney",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "393",
+      "name": "Rod Strickland",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "397",
+      "name": "Reggie Miller",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "399",
+      "name": "Sean Rooks",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "406",
+      "name": "Shaquille O'Neal",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "422",
+      "name": "Avery Johnson",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "436",
+      "name": "Juwan Howard",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "441",
+      "name": "Lamond Murray",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "445",
+      "name": "Wesley Person",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "446",
+      "name": "Lucious Harris",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "452",
+      "name": "Vin Baker",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "467",
+      "name": "Jason Kidd",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "468",
+      "name": "Jon Barry",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "673",
+      "name": "Alan Henderson",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "682",
+      "name": "Bob Sura",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "693",
+      "name": "Joe Smith",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "699",
+      "name": "Brent Barry",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "708",
+      "name": "Kevin Garnett",
+      "fields": {
+        "birthplace": "conflict_review",
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "711",
+      "name": "Jerry Stackhouse",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "714",
+      "name": "Michael Finley",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "727",
+      "name": "Eric Snow",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "739",
+      "name": "Rasheed Wallace",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "754",
+      "name": "Jim Jackson",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "757",
+      "name": "Damon Stoudamire",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "87",
+      "name": "Dikembe Mutombo",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "89",
+      "name": "Nick Van Exel",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "905",
+      "name": "Dale Davis",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "911",
+      "name": "Ervin Johnson",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "923",
+      "name": "Donyell Marshall",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "924",
+      "name": "Anthony Goldwire",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "934",
+      "name": "Derrick Coleman",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "935",
+      "name": "Bryon Russell",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "948",
+      "name": "Marcus Camby",
+      "fields": {
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "949",
+      "name": "Shareef Abdur-Rahim",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "953",
+      "name": "Lorenzen Wright",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "955",
+      "name": "Samaki Walker",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "958",
+      "name": "Vitaly Potapenko",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "959",
+      "name": "Steve Nash",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "962",
+      "name": "Walter McCarty",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "965",
+      "name": "Derek Fisher",
+      "fields": {
+        "high_school": "review_differing_lists",
+        "college": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "966",
+      "name": "Jerome Williams",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "976",
+      "name": "Jeff McInnis",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    },
+    {
+      "nbaId": "978",
+      "name": "Peja Stojakovic",
+      "fields": {
+        "birthplace": "conflict_review"
+      }
+    },
+    {
+      "nbaId": "983",
+      "name": "Moochie Norris",
+      "fields": {
+        "high_school": "review_differing_lists"
+      }
+    }
+  ]
+}

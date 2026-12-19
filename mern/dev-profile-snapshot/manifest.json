@@ -37,43 +37,62 @@
   "ambiguous_wikidata_matches": 21,
   "all": {
     "wikidata_id": 3068,
-    "birth_date": 3017,
-    "birthplace": 3048,
-    "college_history": 2669,
-    "high_school_history": 1746,
-    "reported_affiliations": 2098,
+    "birth_date": 3338,
+    "birthplace": 3076,
+    "college_history": 2705,
+    "high_school_history": 2559,
+    "reported_affiliations": 3094,
     "reported_countries": 2443,
     "citizenships": 3060,
     "team_history": 2916,
-    "draft_record": 1666,
+    "draft_record": 2034,
     "headshot_candidate_url": 4483,
-    "overseas_history_candidates": 160
+    "overseas_history_candidates": 160,
+    "espn_headshot_reported_url": 613,
+    "hometown": 349,
+    "verified_pre_nba_team_seasons": 286
   },
   "qualified": {
     "wikidata_id": 1756,
-    "birth_date": 1742,
-    "birthplace": 1750,
-    "college_history": 1485,
-    "high_school_history": 1013,
-    "reported_affiliations": 1501,
+    "birth_date": 1764,
+    "birthplace": 1764,
+    "college_history": 1492,
+    "high_school_history": 1464,
+    "reported_affiliations": 1761,
     "reported_countries": 1764,
     "citizenships": 1755,
     "team_history": 1655,
-    "draft_record": 1297,
+    "draft_record": 1385,
     "headshot_candidate_url": 1764,
-    "overseas_history_candidates": 112
+    "overseas_history_candidates": 112,
+    "espn_headshot_reported_url": 563,
+    "hometown": 232,
+    "verified_pre_nba_team_seasons": 169
   },
-  "generated_at": "2026-12-19T01:52:54.950805+00:00",
+  "generated_at": "2026-12-19T02:07:13.510747+00:00",
   "sources": [
     "Wikidata P3647, P2685, P569, P19, P27, P69, P413, P54 + qualifiers and team/institution metadata (CC0)",
     "Existing repository regular season totals: reported college/affiliation and country",
-    "SportsDataverse NBA Stats draft release (CC BY 4.0 for their collection work; check underlying provider terms)"
+    "SportsDataverse NBA Stats draft release (CC BY 4.0 for their collection work; check underlying provider terms)",
+    "NBA historical Players.csv (Eoin Moore dataset, NBA-origin): https://www.kaggle.com/datasets/eoinamoore/historical-nba-data-and-player-box-scores",
+    "Basketball Reference-derived player indexes: https://github.com/ricky1435/NBA-Reference-Scraper and https://github.com/sheagk/nba_stats",
+    "NBA/BRef/ESPN ID crosswalk: https://github.com/djblechn-su/nba-player-team-ids",
+    "Sam Learner historical birth/high-school map: https://nba-birthplaces.samlearner.com/",
+    "ESPN roster data 2025\u20132027 retrieved via SportsDataverse releases: https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_nba_rosters",
+    "Pudding historical recruiting records: https://github.com/the-Pudding/data/tree/master/hype",
+    "RealGM historical player-season dataset (2000\u20132020): https://www.kaggle.com/datasets/jacobbaruch/basketball-players-stats-per-season-49-leagues",
+    "Historical NCAA team rosters: https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/ncaa_mbb_team_rosters",
+    "Targeted primary sources: NBA, Sacramento Kings media guide, FIBA, University of Northern Iowa (URLs recorded on player evidence)",
+    "NBA season bio export with explicit Undrafted fields: https://github.com/sethrkeim/nba_stats_explorer/blob/main/all_seasons.csv and https://github.com/sherryrafiqq/NBA-Player-Performance-Multivariate-Statistical-Analysis/blob/main/all_seasons.csv"
   ],
   "notes": [
     "Exact numeric ID plus normalized name/alias or matching Basketball Reference slug for Wikidata; ambiguous matches excluded.",
     "Birthplace is not hometown. Education lists do not imply graduation.",
     "Team time ranges are as reported; league/country metadata may reflect current affiliation. Pre-NBA and overseas candidates are not proof of professional status.",
-    "Missing draft rows are not evidence of undrafted status. Headshot candidate URL is not proof that a portrait exists."
+    "Missing draft rows are not evidence of undrafted status. Headshot candidate URL is not proof that a portrait exists.",
+    "Source agreement is not a guarantee of independent original reporting; NBA-origin copies are grouped. A divergent school list may reflect transfers, not factual contradiction.",
+    "Unknown hometown is not inferred from birthplace or high-school location; unverified headshot links are not verified images.",
+    "Negative draft sentinels without a confirming explicit Undrafted label are candidates for review; positive conflicts retained."
   ],
   "shards": [
     "profiles-00.b64",
@@ -86,5 +105,54 @@
     "profiles-07.b64",
     "profiles-08.b64"
   ],
-  "snapshot_id": "9628b765bc3cd182c9b6"
+  "snapshot_id": "e9e14311a52197dc0b70",
+  "cross_source_audit": {
+    "source_matches_all_ids": {
+      "nba_archive_matches": 3959,
+      "bref_identity": 3100,
+      "bref_index_matches": 2417,
+      "birthmap_matches": 2246,
+      "realgm_matches": 1694,
+      "ncaa_matches": 1167,
+      "espn_matches": 625
+    },
+    "qualified_verification": {
+      "birth_date": {
+        "cross_checked": 1746,
+        "conflict_review": 17,
+        "single_source": 1
+      },
+      "birthplace": {
+        "cross_checked": 1381,
+        "conflict_review": 288,
+        "single_source": 95
+      },
+      "high_school": {
+        "review_differing_lists": 357,
+        "cross_checked": 763,
+        "unknown": 300,
+        "single_source": 344
+      },
+      "college": {
+        "cross_checked": 1060,
+        "unknown": 272,
+        "review_differing_lists": 155,
+        "single_source": 277
+      },
+      "draft": {
+        "source_consistent": 1314,
+        "cross_checked": 335,
+        "single_source": 25,
+        "unknown": 13,
+        "candidate_review": 68,
+        "conflict_review": 9
+      },
+      "hometown": {
+        "unknown": 1532,
+        "single_source": 232
+      }
+    },
+    "confirmed_undrafted": 298,
+    "candidate_undrafted": 68
+  }
 }

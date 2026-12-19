@@ -15,3 +15,10 @@
 .development-details{margin:12px 0;color:inherit;font-size:14px}
 .development-details summary{cursor:pointer}
 @media(max-width:650px){.development-step{grid-template-columns:76px minmax(0,1fr);gap:10px}.development-step-info{padding-left:14px}}
+.verification-status{font-size:11px;font-weight:500;margin-top:3px;color:#9eafc2}
+.verification-status.cross_checked,.verification-status.source_consistent{color:#86efac}
+.verification-status.conflict_review,.verification-status.review_differing_lists,.verification-status.candidate_review{color:#fbbf24}
+.verification-list{display:grid;gap:12px;margin-top:12px}
+.verification-field{padding:10px 12px;border:1px solid #334155;border-radius:6px;overflow-wrap:anywhere}
+.verification-field strong{text-transform:capitalize}
+.verification-field ul{padding-left:18px;margin:8px 0 0;line-height:1.5;color:#a5b4c6}
