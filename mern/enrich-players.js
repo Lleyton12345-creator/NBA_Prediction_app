@@ -41,12 +41,12 @@ function draftFrom(r){
   const round=integer(r.DRAFT_ROUND),pick=integer(r.DRAFT_NUMBER);
   const undrafted=[r.DRAFT_YEAR,r.DRAFT_ROUND,r.DRAFT_NUMBER].some(isUndrafted);
   if(undrafted&&(round||pick))return null;
-  if(undrafted)return {draft_status:'undrafted',draft_round:'N/A',draft_pick:'N/A',...(integer(r.DRAFT_YEAR)?{draft_year:integer(r.DRAFT_YEAR)}:{})};
+  if(undrafted)return {draft_status:'undrafted',draft_round:'Undrafted',draft_pick:'Undrafted',draft_year:'Undrafted',...(integer(r.DRAFT_YEAR)?{draft_eligibility_year:integer(r.DRAFT_YEAR)}:{})};
   if(round&&pick)return {draft_status:'drafted',draft_round:round,draft_pick:pick,...(integer(r.DRAFT_YEAR)?{draft_year:integer(r.DRAFT_YEAR)}:{})};
   return null;
 }
 function missingField(p,f){
-  return missing(p[f])&&!(p.draft_status==='undrafted'&&['draft_round','draft_pick'].includes(f));
+  return missing(p[f])&&!(p.draft_status==='undrafted'&&['draft_year','draft_round','draft_pick'].includes(f));
 }
 export function planPlayer(p,h,c,d){
   const rows=[d,c,h].filter(r=>r&&idOf(r)===String(p.nbaId));
@@ -59,12 +59,14 @@ export function planPlayer(p,h,c,d){
   const candidates=rows.map(r=>({r,value:draftFrom(r)})).filter(x=>x.value);
   const pairs=new Set(candidates.map(({value:v})=>[v.draft_status,v.draft_round,v.draft_pick].join('|')));
   const existing=p.draft_status;
-  const existingPair=existing==='drafted'&&integer(p.draft_round)&&integer(p.draft_pick)?['drafted',integer(p.draft_round),integer(p.draft_pick)].join('|'):existing==='undrafted'?'undrafted|N/A|N/A':null;
+  const existingPair=existing==='drafted'&&integer(p.draft_round)&&integer(p.draft_pick)?['drafted',integer(p.draft_round),integer(p.draft_pick)].join('|'):existing==='undrafted'?'undrafted|Undrafted|Undrafted':null;
   if(pairs.size>1||(existingPair&&pairs.size&&![...pairs].includes(existingPair)))conflicts.push({field:'draft',reason:'source disagreements; existing record preserved'});
   else if(candidates.length){
     const {r,value}=candidates[0];
+    if(value.draft_status==='undrafted'&&!value.draft_eligibility_year&&integer(p.draft_year)&&!p.draft_eligibility_year)value.draft_eligibility_year=integer(p.draft_year);
     for(const [k,v] of Object.entries(value)){
-      if(k==='draft_status'&&['unknown','conflicting',null,undefined].includes(existing))set(k,v,r);
+      if(value.draft_status==='undrafted'&&['draft_year','draft_round','draft_pick'].includes(k))set(k,v,r);
+      else if(k==='draft_status'&&['unknown','conflicting',null,undefined].includes(existing))set(k,v,r);
       else if(missingField(p,k)||existing==='conflicting')set(k,v,r);
     }
   }
