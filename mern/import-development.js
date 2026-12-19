@@ -2,6 +2,7 @@ import {readFileSync} from 'node:fs';
 import {gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
+import {buildPathway} from './development-pathway.js';
 
 export function readSnapshot() {
   const root = new URL('./dev-profile-snapshot/', import.meta.url);
@@ -38,18 +39,37 @@ async function main() {
   const {manifest,rows}=readSnapshot();
   console.log('Validated snapshot:',manifest.snapshot_id);
   console.table(manifest.qualified);
+  const pathways=rows.map(p=>({...p,development_pathway:buildPathway(p)}));
+  console.log('Qualifying players with pre-NBA evidence:',pathways.filter(p=>p.qualifying&&p.development_pathway.hasPreNbaEvidence).length);
   if (!process.argv.includes('--apply')) {console.log('Dry run only. Use --apply to import.');return}
   const {database,close}=await import('./db.js');
   try {
     const db=await database();
     if(db.databaseName !== 'nba_prediction') throw Error('Unexpected database name; refusing to write: '+db.databaseName);
-    const known=new Set((await db.collection('players').distinct('nbaId')).map(String));
+    const projection={nbaId:1,draft_status:1,draft_year:1,draft_round:1,draft_pick:1,first_season:1,_id:0};
+    const sourcePlayers=await db.collection('players').find({}, {projection}).toArray();
+    const existing=new Map(sourcePlayers.map(p=>[String(p.nbaId),p]));
+    const latest=await db.collection('data_audits').findOne({'database.cleanPlayers':{$gt:0}},{sort:{createdAt:-1},projection:{snapshotId:1}});
+    if(latest) {
+      const clean=await db.collection('clean_players').find({snapshotId:latest.snapshotId},{projection}).toArray();
+      for(const c of clean) {
+        const p=existing.get(String(c.nbaId));
+        if(p)for(const k of fields.concat('draft_status'))if(!unknown(c[k])&&c[k]!=='conflicting')p[k]=c[k];
+        if(p&&c.draft_status==='conflicting')p.draft_status='conflicting';
+      }
+    }
+    const known=new Set(existing.keys());
     const missing=rows.filter(p=>!known.has(p.nbaId));
     if(missing.length)throw Error('Database master does not contain '+missing.length+' snapshot player IDs. Seed the matching NBA database before import.');
     const col=db.collection('player_development');
+    for(const p of pathways) {
+      const resolved=resolveDraft(existing.get(p.nbaId)||{},p);
+      p.draft_conflict=resolved.conflict;
+      p.development_pathway=buildPathway(p,resolved.player);
+    }
     await col.createIndex({snapshotId:1,nbaId:1},{unique:true});
     for(let i=0;i<rows.length;i+=250){
-      await col.bulkWrite(rows.slice(i,i+250).map(p=>({replaceOne:{filter:{snapshotId:manifest.snapshot_id,nbaId:p.nbaId},replacement:{...p,snapshotId:manifest.snapshot_id},upsert:true}})),{ordered:true});
+      await col.bulkWrite(pathways.slice(i,i+250).map(p=>({replaceOne:{filter:{snapshotId:manifest.snapshot_id,nbaId:p.nbaId},replacement:{...p,snapshotId:manifest.snapshot_id},upsert:true}})),{ordered:true});
     }
     const count=await col.countDocuments({snapshotId:manifest.snapshot_id});
     const eligible=await col.countDocuments({snapshotId:manifest.snapshot_id,qualifying:true});
