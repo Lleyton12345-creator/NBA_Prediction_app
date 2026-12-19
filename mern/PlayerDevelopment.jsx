@@ -1,5 +1,6 @@
 import React from 'react';
 import './development.css';
+import {educationDisplay} from './player-display.js';
 const statusLabels={cross_checked:'Sources agree',source_consistent:'NBA records agree',single_source:'One source',conflict_review:'Source discrepancy',review_differing_lists:'Different reported lists',candidate_review:'Needs review',unknown:'Unknown'};
 const sourceValue=v=>Array.isArray(v)?v.join(', '):String(v??'Unknown');
 const show=v=>Array.isArray(v)?(v.filter(Boolean).join(', ')||'Unknown'):(v||'Unknown');
@@ -21,16 +22,17 @@ function Milestone({item:m}) {
 }
 export default function PlayerDevelopment({development:dev,pathway}) {
   const d=dev||{},p=pathway||{},e=p.education||{};
+  const education=educationDisplay(e,d);
   const entries=[
     ['Birth date',d.birth_date,'birth_date'],['Birthplace',d.birthplace_detail||d.birthplace,'birthplace'],['Hometown',d.hometown,'hometown'],
     ['Citizenship',d.citizenships],['Country (NBA records)',d.reported_countries],
-    ['High school',e.highSchools,'high_school'],['College',e.colleges,'college'],
-    ['Reported affiliation',e.reportedAffiliations],['Drafted from',!d.draft_conflict&&d.draft_record?.organization],
+    ['High school',e.highSchools,'high_school'],[education.collegeLabel,education.collegeValue,education.collegeField],
+    ...(education.showAffiliation ? [['Reported affiliation',e.reportedAffiliations]] : []),['Drafted from',!d.draft_conflict&&d.draft_record?.organization],
     ['First NBA season',p.firstNbaSeason]
   ];
   return <section className="development-profile">
     <h3>Background &amp; development</h3>
-    <div className="bio-grid">{entries.map(([k,v,f])=><div className="bio-item" key={k}><span>{k}</span><strong>{show(v)}</strong>{f&&d.verification?.[f]&&<small className={'verification-status '+d.verification[f].status}>{statusLabels[d.verification[f].status]||'Unknown'}</small>}</div>)}</div>
+    <div className="bio-grid">{entries.map(([k,v,f])=>{const status=f&&d.verification?.[f]?.status;return <div className="bio-item" key={k}><span>{k}</span><strong>{show(v)}</strong>{status&&status!=='unknown'&&statusLabels[status]&&<small className={'verification-status '+status}>{statusLabels[status]}</small>}</div>})}</div>
     {!dev&&<p className="note">Development records have not been imported for this player.</p>}
     <div className="development-heading"><h3>Pre-NBA development pathway</h3>{p.pathwayCategories?.length>0&&<div className="development-categories">{p.pathwayCategories.map(c=><span key={c}>{c}</span>)}</div>}</div>
     {(!p.hasPreNbaEvidence)&&<p className="note">Pre-NBA history is not yet documented. An unknown history does not mean the player skipped college or overseas basketball.</p>}
