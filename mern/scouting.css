@@ -1,0 +1,110 @@
+/* NBA Prediction original design tokens — see /DESIGN.md */
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #f4f2ed;
+  background: #101113;
+  color-scheme: dark;
+  --canvas:#101113; --panel:#181a1e; --raised:#202327; --line:#33373d;
+  --ink:#f4f2ed; --muted:#adb0b6; --accent:#ffab68; --accent-tint:#332820;
+  --success:#8ad7ac; --warning:#f0c37d;
+}
+.scouting-app {min-height:100vh;background:var(--canvas);color:var(--ink);font-size:14px}
+.scouting-app button,.scouting-app input,.scouting-app select {font:inherit}
+.scouting-app button:focus-visible,.scouting-app input:focus-visible,.scouting-app select:focus-visible,.scouting-app a:focus-visible,.scouting-app summary:focus-visible,.scouting-app .tablewrap:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+.scouting-app .scouting-header {padding:0;border-bottom:1px solid var(--line);background:var(--panel)}
+.header-inner {width:min(1440px,100%);margin:auto;min-height:74px;padding:12px 32px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.scouting-app .brand {font-size:19px;letter-spacing:-.035em;line-height:1.22;gap:11px;font-weight:750}
+.scouting-app .brand small {display:block;font-size:12px;color:var(--muted);letter-spacing:0;margin-top:3px}
+.brand-mark {display:grid;place-items:center;width:40px;height:40px;background:var(--accent);color:#23190f;font-size:15px;letter-spacing:-.07em;border-radius:9px;font-weight:900}
+.workspace-label {font-size:13px;color:var(--muted)}
+.scouting-app main {max-width:1440px;padding:34px 32px 56px}
+.scouting-app .intro {margin-bottom:26px}
+.scouting-app .intro h1 {font-size:clamp(32px,4vw,44px);font-weight:780;line-height:1.12;letter-spacing:-.05em;margin:0 0 9px}
+.scouting-app .intro p {margin:0;color:var(--muted);font-size:15px;line-height:1.5}
+.scouting-app .layout {grid-template-columns:minmax(260px,310px) minmax(0,1fr);gap:20px;align-items:start}
+.scouting-app .panel {background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.scouting-app .panelhead {padding:18px 20px;border-bottom:1px solid var(--line)}
+.scouting-app .panelhead h2 {font-size:17px;font-weight:700;letter-spacing:-.025em}
+.scouting-app .panelhead span {color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.scouting-app .controls {display:grid;gap:14px;padding:18px 16px;margin:0;border-bottom:1px solid var(--line)}
+.scouting-app .controls label {min-width:0;font-size:12px;font-weight:600;color:var(--muted);gap:7px}
+.scouting-app .controls input,.scouting-app .controls select {width:100%;min-width:0;min-height:44px;background:var(--raised);border:1px solid var(--line);padding:11px 12px;border-radius:9px;color:var(--ink);font-size:14px}
+.scouting-app .controls input::placeholder {color:#93969d}
+.scouting-app .controls input:focus,.scouting-app .controls select:focus {border-color:var(--accent)}
+.scouting-app .playerlist {height:clamp(360px,calc(100vh - 396px),720px);min-height:320px;scrollbar-color:var(--line) transparent;scrollbar-width:thin}
+.scouting-app .player {display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;padding:12px 16px 12px 20px;border-bottom:1px solid #292c31;border-left:3px solid transparent;font-weight:500;color:var(--ink);transition:background .12s ease}
+.scouting-app .player:hover {background:var(--raised)}
+.scouting-app .player.active {background:var(--accent-tint);border-left-color:var(--accent);color:var(--accent);font-weight:650}
+.scouting-app .player:focus-visible {outline-offset:-3px}
+.row-arrow {color:var(--muted);font-size:19px;line-height:1}
+.scouting-app .player.active .row-arrow {color:var(--accent)}
+.list-empty {padding:16px 20px;color:var(--muted)}
+.scouting-app .profile {padding:26px;min-height:620px}
+.scouting-app .playerhero {display:grid;grid-template-columns:minmax(124px,184px) minmax(0,1fr);gap:24px;margin:0 0 24px;align-items:start}
+.scouting-app .portrait {display:flex;align-items:center;justify-content:center;min-height:160px;align-self:stretch;background:var(--raised);border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.scouting-app .headshot,.scouting-app .photo-fallback {width:100%;height:auto;min-height:144px;max-height:220px;aspect-ratio:1.32;object-fit:contain;align-self:center;background:transparent;border:0;border-radius:0}
+.scouting-app .photo-fallback {color:var(--accent);font-weight:750}
+.scouting-app .hero-text h2 {font-size:clamp(27px,3vw,38px);font-weight:770;letter-spacing:-.045em;line-height:1.15;margin:0 0 13px}
+.scouting-app .bio-grid {grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:8px;margin:0}
+.scouting-app .bio-item {background:var(--raised);border:1px solid #2d3035;padding:11px 12px;border-radius:8px;min-width:0}
+.scouting-app .bio-item span {font-size:12px;color:var(--muted);margin-bottom:5px;line-height:1.3}
+.scouting-app .bio-item strong {font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+.career-stats {border-top:1px solid var(--line);padding:24px 0 10px}
+.scouting-app h3,.scouting-app .development-profile h3 {font-size:18px;font-weight:700;letter-spacing:-.015em;margin:0 0 12px}
+.scouting-app .tabs {display:flex;gap:5px;flex-wrap:wrap;margin:0 0 14px;padding:4px;background:#141518;border:1px solid var(--line);border-radius:9px;width:fit-content}
+.scouting-app .tabs button {background:transparent;color:var(--muted);border:1px solid transparent;border-radius:6px;min-height:38px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer}
+.scouting-app .tabs button:hover {background:var(--raised);color:var(--ink)}
+.scouting-app .tabs button.active {background:var(--accent-tint);color:var(--accent);border-color:#6a4c36}
+.scouting-app .tablewrap {border:1px solid var(--line);border-radius:9px;scrollbar-color:var(--line) transparent}
+.scouting-app table {font-size:13px;font-variant-numeric:tabular-nums;line-height:1.4}
+.scouting-app th,.scouting-app td {padding:12px;border-bottom:1px solid #2e3136}
+.scouting-app th {color:var(--muted);font-size:12px;font-weight:650;background:var(--raised)}
+.scouting-app td:first-child {background:var(--panel);font-weight:650}
+.scouting-app th:first-child {background:var(--raised)}
+.scouting-app td:nth-child(2),.scouting-app th:nth-child(2){text-align:left}
+.scouting-app tbody tr:hover td {background:#22252a}
+.scouting-app tbody tr:last-child td {border-bottom:0}
+.scouting-app .note {color:var(--muted);font-size:12px;line-height:1.65;margin:11px 0}
+.scouting-app .development-profile {border-top-color:var(--line);padding:24px 0 0;margin-top:13px}
+.scouting-app .development-profile .bio-grid {grid-template-columns:repeat(auto-fit,minmax(156px,1fr))}
+.scouting-app .development-profile .bio-item {gap:5px}
+.scouting-app .development-profile .bio-item span {margin-bottom:0}
+.scouting-app .development-profile .verification-status {font-size:11px}
+.scouting-app .development-categories span,.scouting-app .verification-field {border-color:var(--line);color:var(--muted)}
+.scouting-app .development-step-info {border-left-color:var(--line)}
+.scouting-app .development-step-info::before {background:var(--accent);box-shadow:0 0 0 3px var(--panel)}
+.scouting-app .development-date,.scouting-app .development-category,.scouting-app .development-description,.scouting-app .verification-field ul {color:var(--muted)}
+.scouting-app .verification-status.cross_checked,.scouting-app .verification-status.source_consistent {color:var(--success)}
+.scouting-app .verification-status.conflict_review,.scouting-app .verification-status.review_differing_lists,.scouting-app .verification-status.candidate_review {color:var(--warning)}
+.scouting-app .development-details {border:1px solid var(--line);border-radius:9px;padding:12px 14px;background:var(--raised)}
+.scouting-app a {color:var(--accent)}
+.scouting-app .empty {display:flex;min-height:560px;flex-direction:column;align-items:center;justify-content:center;padding:40px 14px;color:var(--muted)}
+.scouting-app .empty h2 {font-size:23px;color:var(--ink);letter-spacing:-.025em;margin:16px 0 5px}
+.scouting-app .empty p {max-width:300px;line-height:1.6;margin:0;text-align:center}
+.empty-symbol {width:64px;height:64px;border:1px solid var(--line);border-radius:13px;background:var(--raised);display:flex;align-items:flex-end;justify-content:center;gap:5px;padding:16px}
+.empty-symbol span {width:8px;background:var(--accent);border-radius:3px 3px 0 0;height:35%}
+.empty-symbol span:nth-child(2){height:65%;opacity:.8}
+.empty-symbol span:nth-child(3){height:100%;opacity:.55}
+.error-banner {background:#392322;border:1px solid #78403e;color:#ffd1cb;padding:12px 15px;border-radius:8px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between}
+.error-banner button {background:none;color:inherit;border:0;cursor:pointer;font-size:22px}
+@media(max-width:900px){
+ .scouting-app .layout{grid-template-columns:1fr}
+ .scouting-app .playerlist{height:250px;min-height:0}
+ .scouting-app .controls{grid-template-columns:1fr 1fr}
+ .scouting-app .profile{min-height:360px}
+ .scouting-app .empty{min-height:300px}
+}
+@media(max-width:600px){
+ .header-inner{padding:12px 16px;min-height:64px}
+ .workspace-label{display:none}
+ .scouting-app main{padding:24px 14px 40px}
+ .scouting-app .intro h1{font-size:32px}
+ .scouting-app .controls{grid-template-columns:1fr}
+ .scouting-app .profile{padding:16px}
+ .scouting-app .playerhero{grid-template-columns:1fr;gap:16px}
+ .scouting-app .portrait{min-height:145px;max-width:210px}
+ .scouting-app .bio-grid,.scouting-app .development-profile .bio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .scouting-app .tabs button{padding:8px 10px}
+ .scouting-app th,.scouting-app td{padding:10px}
+}
+@media(prefers-reduced-motion:reduce){.scouting-app *{transition:none!important;scroll-behavior:auto!important}}
