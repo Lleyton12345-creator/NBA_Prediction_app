@@ -2,7 +2,7 @@ import React, {useState, useEffect} from 'react';
 import {createRoot} from 'react-dom/client';
 import '../app.css';
 import PlayerDevelopment from './PlayerDevelopment.jsx';
-import {formatStat} from './player-display.js';
+import {formatStat, formatSeasonTeam} from './player-display.js';
 import './scouting.css';
 
 const api = async (url, signal) => {
@@ -101,7 +101,7 @@ function App() {
               </div>
               <div className="tablewrap" tabIndex={0} aria-label="Scrollable statistics table">
                 <table><thead><tr><th scope="col">Season</th><th scope="col">Team</th>{groups[tab].map(([k,l])=><th scope="col" key={k}>{l}</th>)}</tr></thead>
-                <tbody>{rows.map(r=><tr key={r.season+'|'+r.teamKey}><td>{r.season}</td><td>{val(r,'team_abbreviation','team_abbr','teamKey')}</td>{groups[tab].map(([k])=><td key={k}>{formatStat(val(r,k),k)}</td>)}</tr>)}</tbody></table>
+                <tbody>{rows.map(r=><tr key={r.season+'|'+r.teamKey}><td>{r.season}</td><td>{formatSeasonTeam(r)}</td>{groups[tab].map(([k])=><td key={k}>{formatStat(val(r,k),k)}</td>)}</tr>)}</tbody></table>
               </div>
               <p className="note">Team splits retained; source statistics are not independently audited. Unknown roster information is not treated as retirement.</p>
             </section>
