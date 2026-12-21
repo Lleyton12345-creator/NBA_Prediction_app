@@ -93,3 +93,50 @@ export function educationDisplay(education = {}, development = {}) {
   if(reportedCollege) return {collegeLabel:'College',collegeValue:reportedCollege,collegeField:null,additionalProgram:null,reportedCollege:true};
   return {collegeLabel:'College',collegeValue:highSchoolDirect?'N/A':[],collegeField:highSchoolDirect?null:'college',additionalProgram:null};
 }
+
+// The source dataset's 30 NBA franchise IDs (same ordering as clean-data.js).
+const nbaFranchises = [
+  ['ATL','Atlanta Hawks'],['BOS','Boston Celtics'],['CLE','Cleveland Cavaliers'],
+  ['NOP','New Orleans Pelicans'],['CHI','Chicago Bulls'],['DAL','Dallas Mavericks'],
+  ['DEN','Denver Nuggets'],['GSW','Golden State Warriors'],['HOU','Houston Rockets'],
+  ['LAC','Los Angeles Clippers'],['LAL','Los Angeles Lakers'],['MIA','Miami Heat'],
+  ['MIL','Milwaukee Bucks'],['MIN','Minnesota Timberwolves'],['BKN','Brooklyn Nets'],
+  ['NYK','New York Knicks'],['ORL','Orlando Magic'],['IND','Indiana Pacers'],
+  ['PHI','Philadelphia 76ers'],['PHX','Phoenix Suns'],['POR','Portland Trail Blazers'],
+  ['SAC','Sacramento Kings'],['SAS','San Antonio Spurs'],['OKC','Oklahoma City Thunder'],
+  ['TOR','Toronto Raptors'],['UTA','Utah Jazz'],['MEM','Memphis Grizzlies'],
+  ['WAS','Washington Wizards'],['DET','Detroit Pistons'],['CHA','Charlotte Hornets']
+];
+const teamAbbrAliases={BRK:'BKN',NJN:'BKN',NOH:'NOP',NOK:'NOP',CHO:'CHA',CHH:'CHA',SEA:'OKC',VAN:'MEM',PHO:'PHX',GS:'GSW',SA:'SAS',UTAH:'UTA',NY:'NYK',NO:'NOP',WSH:'WAS','L.A.C.':'LAC'};
+
+function resolveTeam(value, season) {
+  if(value==null) return null;
+  const raw=String(value).trim(), upper=raw.toUpperCase();
+  const alias=teamAbbrAliases[upper] || upper;
+  let index=/^\d+$/.test(raw) ? Number(raw)-1610612737 :
+    nbaFranchises.findIndex(([abbr,name])=>abbr===alias||name.toUpperCase()===upper);
+  // Preserve explicit historical names and common source aliases.
+  const historical={'NEW JERSEY NETS':'New Jersey Nets','SEATTLE SUPERSONICS':'Seattle SuperSonics',
+    'NEW ORLEANS HORNETS':'New Orleans Hornets','NEW ORLEANS/OKLAHOMA CITY HORNETS':'New Orleans/Oklahoma City Hornets',
+    'CHARLOTTE BOBCATS':'Charlotte Bobcats','VANCOUVER GRIZZLIES':'Vancouver Grizzlies','LA CLIPPERS':'Los Angeles Clippers'};
+  if(historical[upper]) return historical[upper];
+  if(!nbaFranchises[index]) return null;
+  const start=Number(String(season??'').match(/^\d{4}/)?.[0]);
+  if(index===14 && start<2012) return 'New Jersey Nets';
+  if(index===3 && start<2013) return start===2005||start===2006?'New Orleans/Oklahoma City Hornets':'New Orleans Hornets';
+  if(index===29 && start>=2004 && start<2014) return 'Charlotte Bobcats';
+  if(index===23 && start<2008) return 'Seattle SuperSonics';
+  if(index===26 && start<2001) return 'Vancouver Grizzlies';
+  return nbaFranchises[index][1];
+}
+
+export function formatSeasonTeam(row = {}) {
+  const resolve=value=>resolveTeam(value,row.season);
+  // For combined multi-team totals, the source records the last team separately.
+  // Do not attribute the whole combined season to that one franchise.
+  const combined=Number(row.team_count)>1;
+  const last=resolve(row.player_last_team_id);
+  const team=[row.team_id,row.teamKey,row.team_name,row.team_abbreviation,row.team_abbr].map(resolve).find(Boolean);
+  if(combined) return last ? last+' (last team; combined stats)' : team ? team+' (combined stats)' : 'N/A';
+  return team || last || 'N/A';
+}
